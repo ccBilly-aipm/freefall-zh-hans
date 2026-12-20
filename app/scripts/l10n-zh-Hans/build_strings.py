@@ -9,6 +9,7 @@ the table: a key, the English wording exactly as the code has it, and its Chines
 is a pattern for text with something filled in; its value fills with `%@` or `%1$@`…, never more
 than the key has.
 """
+
 import os
 import re
 import subprocess
@@ -118,14 +119,19 @@ def main():
     os.makedirs(lproj, exist_ok=True)
     files = {"Localizable.strings": text, "InfoPlist.strings": info}
     if "--check" in sys.argv:
-        stale = [n for n, t in files.items() if not os.path.exists(os.path.join(lproj, n))
-                 or open(os.path.join(lproj, n), encoding="utf-8").read() != t]
+        stale = [
+            n
+            for n, t in files.items()
+            if not os.path.exists(os.path.join(lproj, n)) or open(os.path.join(lproj, n), encoding="utf-8").read() != t
+        ]
         for n in stale:
             print(f"STALE app/Resources/zh-Hans.lproj/{n}: run build_strings.py")
         sys.exit(1 if stale else 0)
     for n, t in files.items():
         write(os.path.join(lproj, n), t)
-        print(subprocess.run(["plutil", "-lint", os.path.join(lproj, n)], capture_output=True, text=True).stdout.strip())
+        print(
+            subprocess.run(["plutil", "-lint", os.path.join(lproj, n)], capture_output=True, text=True).stdout.strip()
+        )
 
 
 if __name__ == "__main__":

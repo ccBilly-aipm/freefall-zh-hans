@@ -10,7 +10,11 @@ TextField, SecureField, Toggle, Section, Picker, Menu, FormHeader, SectionHeader
 OBSwitch(title:), .help, title:, hint:, placeholder:, detail:) and is not wrapped in L():
 SwiftUI looks those up by their English wording, with each interpolation as %@.
 """
-import re, sys, glob, os
+
+import glob
+import os
+import re
+import sys
 
 here = os.path.dirname(os.path.abspath(__file__))
 root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "..", "..", "..")
@@ -34,7 +38,12 @@ seen = {}
 files = glob.glob(os.path.join(root, "app/Sources/FreefallApp/**/*.swift"), recursive=True)
 files += glob.glob(os.path.join(root, "app/Sources/FreefallClient/UI/**/*.swift"), recursive=True)
 for f in sorted(files):
-    if "/build/" in f or f.endswith(("Shots.swift", "SelfTest.swift")) or "FixtureApp" in f or f.endswith("Localized.swift"):
+    if (
+        "/build/" in f
+        or f.endswith(("Shots.swift", "SelfTest.swift"))
+        or "FixtureApp" in f
+        or f.endswith("Localized.swift")
+    ):
         continue
     for n, line in enumerate(open(f, encoding="utf-8"), 1):
         code = line if line.count('"') % 2 == 0 else line.split("//")[0]

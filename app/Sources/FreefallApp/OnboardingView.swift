@@ -222,7 +222,7 @@ struct OnboardingView: View {
             } else {
                 Text("\(tab.number)").font(.system(.callout, weight: .bold)).monospacedDigit()
             }
-            Text(tab.name).font(.system(.callout, weight: current ? .semibold : .medium))
+            Text(L(tab.name)).font(.system(.callout, weight: current ? .semibold : .medium))
         }
         .foregroundStyle(current ? OB.actionText : OB.ink2)
         .padding(.horizontal, 12).frame(minHeight: 28)
@@ -237,13 +237,13 @@ struct OnboardingView: View {
 
     var header: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(copy.title)
+            Text(L(copy.title))
                 .font(.system(size: titleSize, weight: .bold)).tracking(-0.5)
                 .foregroundStyle(OB.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .obLabel(copy.title)
                 .accessibilityAddTraits(.isHeader)
-            Text(copy.subtitle)
+            Text(L(copy.subtitle))
                 .font(.system(size: subtitleSize))
                 .foregroundStyle(OB.ink2)
                 .fixedSize(horizontal: false, vertical: true)
@@ -262,14 +262,14 @@ struct OnboardingView: View {
             }
             Spacer()
             if let note = footerNote {
-                Text(note).font(.system(.callout, weight: .medium)).foregroundStyle(OB.ink2)
+                Text(L(note)).font(.system(.callout, weight: .medium)).foregroundStyle(OB.ink2)
             }
             if flow.canSkip {
                 Button("Skip") { move { $0.skip(facts) } }
                     .buttonStyle(OBTextButton())
                     .obControl("Skip", hint: skipHint)
             }
-            Button(primaryTitle) { primary() }
+            Button(L(primaryTitle)) { primary() }
                 .buttonStyle(OBPrimaryButton())
                 .keyboardShortcut(.defaultAction)
                 .disabled(!primaryEnabled)
@@ -322,7 +322,7 @@ struct OnboardingView: View {
     @ViewBuilder var shareStep: some View {
         VStack(alignment: .leading, spacing: 14) {
             // The disclosure itself, word for word (Disclosure.firstRun).
-            Text(state.disclosureText)
+            Text(L(state.disclosureText))
                 .font(.system(.title3, weight: .medium)).foregroundStyle(OB.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .textSelection(.enabled)
@@ -334,11 +334,11 @@ struct OnboardingView: View {
                     RoundedRectangle(cornerRadius: 2).fill(OB.action).frame(width: 4).padding(.vertical, 14)
                         .accessibilityHidden(true)
                 }
-            Text(Disclosure.onDeviceSpeech)
+            Text(L(Disclosure.onDeviceSpeech))
                 .font(.callout).foregroundStyle(OB.ink2)
                 .fixedSize(horizontal: false, vertical: true)
             if let new = state.disclosureNewLine {
-                Label(new, systemImage: "exclamationmark.circle.fill")
+                Label(L(new), systemImage: "exclamationmark.circle.fill")
                     .font(.system(.body, weight: .semibold)).foregroundStyle(OB.ink)
             }
             HStack(spacing: 12) {
@@ -348,9 +348,9 @@ struct OnboardingView: View {
             }
             if state.captureMode == .app {
                 privateAppRow
-                Text(state.sendingText + ".").font(.callout).foregroundStyle(OB.ink2)
+                Text(L(state.sendingText + ".")).font(.callout).foregroundStyle(OB.ink2)
             } else {
-                Text(Disclosure.privateModeHint + " Turn it on here or later in Settings > Privacy.")
+                Text(L(Disclosure.privateModeHint + " Turn it on here or later in Settings > Privacy."))
                     .font(.callout).foregroundStyle(OB.ink2).fixedSize(horizontal: false, vertical: true)
             }
         }
@@ -418,7 +418,7 @@ struct OnboardingView: View {
         HStack(spacing: 12) {
             Image(systemName: p.icon).font(.system(size: 14, weight: .semibold)).foregroundStyle(OB.ink2)
                 .frame(width: 28).accessibilityHidden(true)
-            Text(p.name).font(.system(.body, weight: .semibold)).foregroundStyle(OB.ink)
+            Text(L(p.name)).font(.system(.body, weight: .semibold)).foregroundStyle(OB.ink)
             Spacer()
             OBStatusTag(on: true, onText: "Allowed")
         }
@@ -439,11 +439,11 @@ struct OnboardingView: View {
                 .background(RoundedRectangle(cornerRadius: 10).fill(OB.surface))
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 3) {
-                Text(p.name).font(.system(.title3, weight: .semibold)).foregroundStyle(OB.ink)
-                Text(p.why).font(.callout).foregroundStyle(OB.ink2).fixedSize(horizontal: false, vertical: true)
-                if isMic, let note = micNote { Text(note).font(.system(.callout, weight: .semibold)).foregroundStyle(OB.ink) }
+                Text(L(p.name)).font(.system(.title3, weight: .semibold)).foregroundStyle(OB.ink)
+                Text(L(p.why)).font(.callout).foregroundStyle(OB.ink2).fixedSize(horizontal: false, vertical: true)
+                if isMic, let note = micNote { Text(L(note)).font(.system(.callout, weight: .semibold)).foregroundStyle(OB.ink) }
                 if i == 0, let note = ControlPermission.note() {
-                    Text(note).font(.callout).foregroundStyle(OB.ink2).fixedSize(horizontal: false, vertical: true)
+                    Text(L(note)).font(.callout).foregroundStyle(OB.ink2).fixedSize(horizontal: false, vertical: true)
                 }
             }
             .accessibilityElement(children: .combine)
@@ -451,7 +451,7 @@ struct OnboardingView: View {
             OBStatusTag(on: false, onText: "Allowed", offText: current ? "Next" : "Not yet")
                 .accessibilityElement(children: .ignore)
                 .obLabel("\(p.name): not allowed yet")
-            Button(button) {
+            Button(L(button)) {
                 if isMic {
                     Task { await mic.resolve { PermissionsModel.open(p.pane) } }
                 } else {
@@ -482,24 +482,24 @@ struct OnboardingView: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 12) {
                 Button { runGuide() } label: {
-                    Label(guide == .idle ? "Show me" : "Run again", systemImage: "play.fill").labelStyle(.titleAndIcon)
+                    Label(L(guide == .idle ? "Show me" : "Run again"), systemImage: "play.fill").labelStyle(.titleAndIcon)
                 }
                 .buttonStyle(OBSecondaryButton())
                 .disabled(guide.running)
                 .obControl(guide == .idle ? "Show me" : "Run again",
                            hint: "Freefall searches a practice directory in the picture above. Nothing on your Mac is touched.")
-                Text(guide.caption).font(.system(.body, weight: .medium)).foregroundStyle(OB.ink2)
+                Text(L(guide.caption)).font(.system(.body, weight: .medium)).foregroundStyle(OB.ink2)
                     .obLabel("Practice: \(guide.caption)")
             }
             HStack(spacing: 10) {
-                Button(hasKey ? "Or try a dry run on your own screen" : "Or try \u{201C}\(AppState.instantDemoText)\u{201D} on your screen") {
+                Button(L(hasKey ? "Or try a dry run on your own screen" : "Or try \u{201C}\(AppState.instantDemoText)\u{201D} on your screen")) {
                     hasKey ? state.runDemo() : state.runInstantDemo()
                 }
                 .buttonStyle(OBTextButton(accent: true))
                 .disabled(!flow.maySend(facts) || state.demo == .running)
                 .obControl(hasKey ? "Try a dry run on your own screen" : "Try \(AppState.instantDemoText) on your screen",
                            hint: "Dry run: Freefall looks and plans on your real screen, and clicks nothing. Uses the model you picked.")
-                if let line = demoLine { Text(line).font(.callout).foregroundStyle(OB.ink2).lineLimit(2) }
+                if let line = demoLine { Text(L(line)).font(.callout).foregroundStyle(OB.ink2).lineLimit(2) }
             }
             HStack(spacing: 12) {
                 Text("Mode").font(.system(.callout, weight: .semibold)).foregroundStyle(OB.ink2)
@@ -535,7 +535,7 @@ struct OnboardingView: View {
     func safetyRow<Lead: View>(lead: Lead, text: String, spoken: String? = nil) -> some View {
         HStack(spacing: 12) {
             lead.frame(width: 78, alignment: .leading).accessibilityHidden(true)
-            Text(text).font(.system(.body, weight: .semibold)).foregroundStyle(OB.ink)
+            Text(L(text)).font(.system(.body, weight: .semibold)).foregroundStyle(OB.ink)
                 .fixedSize(horizontal: false, vertical: true)
             Spacer(minLength: 0)
         }
@@ -551,12 +551,12 @@ struct OnboardingView: View {
         return VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 10) {
                 if let open { OBKeycap(text: open.display) }
-                Text(open == nil ? fallback : "opens Freefall from any app, even when its menu-bar icon is hidden.")
+                Text(L(open == nil ? fallback : "opens Freefall from any app, even when its menu-bar icon is hidden."))
                     .font(.system(.body, weight: .semibold)).foregroundStyle(OB.ink)
                     .fixedSize(horizontal: false, vertical: true)
             }
             if let note = state.openShortcutNote {
-                Label(note, systemImage: "exclamationmark.triangle.fill")
+                Label(L(note), systemImage: "exclamationmark.triangle.fill")
                     .font(.callout).foregroundStyle(OB.ink)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -653,7 +653,7 @@ struct OBFieldLook: View {
     var menu = false
     var body: some View {
         HStack {
-            Text(text).font(mono ? .system(.body, design: .monospaced) : .body)
+            Text(L(text)).font(mono ? .system(.body, design: .monospaced) : .body)
                 .foregroundStyle(placeholder ? OB.ink2 : OB.ink).lineLimit(1)
             Spacer(minLength: 4)
             if menu { Image(systemName: "chevron.up.chevron.down").font(.system(size: 10, weight: .semibold)).foregroundStyle(OB.ink2) }

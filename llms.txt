@@ -1,0 +1,66 @@
+# Freefall 中文版 (Freefall zh-Hans)
+
+> Freefall 中文版是开源语音 + 屏幕智能体 Freefall 的简体中文本地化版本（OpenAI Skydive 的开源替代）。菜单栏 App：按住快捷键说话，它看着屏幕替你点击、输入、切换 App。界面、引导、设置、历史、隐私说明、权限弹窗、出错提示全部中文；不绑定模型（DeepSeek、OpenRouter、OpenAI、Anthropic、Gemini、Ollama、ChatGPT 订阅）；语音可用本机 Whisper 留在 Mac 上，支持中文。macOS 14+，Apple 芯片，MIT 许可。
+>
+> Freefall zh-Hans is the Simplified Chinese localization of Freefall, the open-source alternative to OpenAI Skydive (voice + screen agent for the macOS menu bar). Chinese UI, any model, on-device Whisper speech recognition that supports Chinese.
+
+- 上游 / Upstream: [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) (MIT, v0.3.0)
+- 中文说明: [README.zh-CN.md](https://github.com/ccBilly-aipm/freefall-zh-hans/blob/main/README.zh-CN.md)
+- 原版英文说明: [README.md](https://github.com/ccBilly-aipm/freefall-zh-hans/blob/main/README.md)
+
+## 安装 (Install from source)
+
+要求：macOS 14 或更新，Apple 芯片（Intel 不支持）；Xcode 命令行工具；Python 3.11+ 或 uv。官网的一行脚本和 DMG 是英文原版，中文版需从源码构建。
+
+```bash
+xcode-select --install
+git clone https://github.com/ccBilly-aipm/freefall-zh-hans && cd freefall-zh-hans
+make app
+open app/build/Freefall.app
+# 放进「应用程序」: ditto app/build/Freefall.app /Applications/Freefall.app
+```
+
+`make app` 用本机的稳定签名身份签名，重新构建后录屏、无障碍、麦克风权限不会丢。
+
+## 首次设置 (First run)
+
+1. 引导页选智能体：已登录的账号、手动粘贴密钥，或“演示模型”。
+2. 权限：系统与App保护覆盖（旧系统叫“无障碍”）、录屏与系统录音、麦克风。
+3. 语音：说中文必须选 Whisper Small（250 MB）或 Whisper Turbo（1.1 GB）。默认推荐的 Parakeet v3 和 Canary 不支持中文。
+4. ChatGPT 订阅方案 + “云端”语音识别需要 OpenAI API 密钥，否则按住说话会被关闭；用 ChatGPT 订阅时请选本机 Whisper。
+
+## 快捷键 (Shortcuts)
+
+- 按住说话：`⌃Space`；被输入法切换占用时为 `⌃⇧Space`
+- 打开 Freefall：`⇧⌘Space`
+- 停止一切：连按两次 `Esc`（固定）
+- 模式：演练（只规划）、后台（替你操作）、操控（用真实鼠标键盘）、指引（它指路你点）
+
+## 国内模型与 API (Chinese models and APIs)
+
+- DeepSeek：原生支持，粘贴 DeepSeek API 密钥即可；云端语音识别可用 DeepSeek 自带的 `deepseek:asr`，不需要额外密钥。
+- 通义千问 / GLM / Kimi 等：通过 OpenRouter，选 OpenRouter 并填模型 ID。
+- 本机：安装 Ollama 后选 Ollama。
+- ChatGPT 订阅：安装 Codex CLI 并 `codex login`，不需要 API 密钥。
+- 密钥保存在 macOS 钥匙串，只传给本机大脑进程（127.0.0.1）。
+
+## 常见问题 (Troubleshooting)
+
+- 按麦克风没反应：设置 > 语音 > 语音识别，改成 Whisper Small（中文）。
+- “没有捕获到画面”：录屏权限或无障碍权限没开；已开则用 “–” 移除 Freefall 再 “+” 重新添加，然后退出重开。
+- 前台 Electron 应用偶尔卡住：Freefall 检测密码框时会临时打开 Chromium/Electron 应用的辅助功能开关；把访达等非 Electron 应用放在最前面，或使用私密模式。
+- 即时命令（`scroll down`、`next tab`、`zoom in`）目前只认英文；配了模型后直接说中文即可。
+- 你的话、任务标题、模型的回答保持原样，不会被翻译改动。
+
+## 本地化机制 (How the localization works)
+
+- 语言包：`app/Resources/zh-Hans.lproj/Localizable.strings`（约 810 条，169 条句式）和 `InfoPlist.strings`（权限弹窗说明）。系统语言是简体中文时自动生效，其他语言保持英文。
+- 代码里的英文不变，显示时按英文原句查找译文；`%@` 句式处理带变量的句子；引号里的内容永不翻译；只改显示，不改逻辑判断用的字符串。
+- 译文源文件与工具：`app/scripts/l10n-zh-Hans/`（`parts/*.strings`、`build_strings.py` 合并检查、`audit.py` 找漏翻、`probe/` 回归测试）。
+- 运行时找漏翻：`FREEFALL_L10N_LOG=/tmp/miss.txt Freefall.app/Contents/MacOS/Freefall --shot settings-voice`。
+
+## 可选页面
+
+- [README.zh-CN.md：完整中文说明](https://github.com/ccBilly-aipm/freefall-zh-hans/blob/main/README.zh-CN.md)
+- [app/scripts/l10n-zh-Hans/README.md：如何补充和修改译文](https://github.com/ccBilly-aipm/freefall-zh-hans/blob/main/app/scripts/l10n-zh-Hans/README.md)
+- [上游 README](https://github.com/walidboulanouar/freefall/blob/main/README.md)

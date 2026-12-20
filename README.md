@@ -1,3 +1,8 @@
+> **简体中文版** · 本仓库是 Freefall 的简体中文本地化版本：界面、引导、设置、提示全部中文，功能与上游一致，语音可用支持中文的本机 Whisper。
+> 中文安装与使用说明见 [README.zh-CN.md](README.zh-CN.md)；给 AI 智能体看的事实摘要见 [llms.txt](llms.txt)。
+>
+> **Simplified Chinese build of Freefall** (the UI localized, same features as upstream): see [README.zh-CN.md](README.zh-CN.md) and [llms.txt](llms.txt).
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/freefall-logo-dark.png">
@@ -15,6 +20,8 @@
 </p>
 
 <p align="center"><b>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.</b></p>
+
+<p align="center"><sub>简体中文界面 · Simplified Chinese UI: <a href="README.zh-CN.md">README.zh-CN.md</a></sub></p>
 
 <p align="center">
   <img src="assets/freefall-hook-talk-small.gif" alt="Freefall in motion: you say what you want, and the Freefall companion flies to the right spot on screen and does it." width="420">

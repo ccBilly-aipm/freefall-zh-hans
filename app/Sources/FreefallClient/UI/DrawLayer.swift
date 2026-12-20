@@ -298,7 +298,7 @@ enum DrawRenderer {
             c.draw(img, in: CGRect(x: x, y: r.midY - 7, width: 14, height: 14))
             x += 18
         }
-        let t = c.resolve(Text(text).font(Font(DrawMetrics.labelFont)).foregroundColor(.white))
+        let t = c.resolve(Text(L(text)).font(Font(DrawMetrics.labelFont)).foregroundColor(.white))
         c.draw(t, at: CGPoint(x: x, y: r.midY), anchor: .leading)
     }
 
@@ -306,7 +306,7 @@ enum DrawRenderer {
         mark(at: CGPoint(x: p.x + DrawMetrics.mark / 2, y: p.y), disc: color, ink: .white, in: &c)
         var l = c
         l.addFilter(.shadow(color: .black.opacity(0.55), radius: 2))
-        l.draw(l.resolve(Text(s).font(Font(DrawMetrics.textFont)).foregroundColor(color)),
+        l.draw(l.resolve(Text(L(s)).font(Font(DrawMetrics.textFont)).foregroundColor(color)),
                at: CGPoint(x: p.x + DrawMetrics.markSpan, y: p.y), anchor: .leading)
     }
 
@@ -383,7 +383,7 @@ struct CardButton: View {
     var body: some View {
         HStack(spacing: 4) {
             Image(systemName: symbol).font(.system(size: 10, weight: .bold))
-            if let title { Text(title).font(Theme.Typography.caption) }
+            if let title { Text(L(title)).font(Theme.Typography.caption) }
         }
         .foregroundStyle(Theme.Palette.ink2)
         .padding(.horizontal, title == nil ? 6 : 8)
@@ -392,9 +392,9 @@ struct CardButton: View {
         .contentShape(Capsule())
         .onHover { hover = $0 }
         .onTapGesture(perform: action)
-        .help(help)
+        .help(L(help))
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(help)
+        .accessibilityLabel(L(help))
         .accessibilityAddTraits(.isButton)
         .accessibilityAction(.default, action)
     }
@@ -413,7 +413,7 @@ struct NoteCard: View {
                 Text("Freefall").font(Theme.Typography.caption).foregroundStyle(Theme.Palette.ink2)
             }
             .frame(height: DrawMetrics.cardHeader - 4)
-            Text(text).font(Font(DrawMetrics.cardFont)).foregroundStyle(Theme.Palette.ink)
+            Text(L(text)).font(Font(DrawMetrics.cardFont)).foregroundStyle(Theme.Palette.ink)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .accessibilityElement(children: .combine)
@@ -511,7 +511,7 @@ struct AnswerCard: View {
                 inline(t).font(.system(size: 13)).foregroundStyle(Theme.Palette.ink).fixedSize(horizontal: false, vertical: true)
             }
         case .code(let t):
-            Text(t).font(Theme.Typography.mono).foregroundStyle(Theme.Palette.ink)
+            Text(L(t)).font(Theme.Typography.mono).foregroundStyle(Theme.Palette.ink)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(8)
                 .background(RoundedRectangle(cornerRadius: 6).fill(Theme.Palette.surfaceSunken))

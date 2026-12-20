@@ -1,0 +1,273 @@
+/* 菜单栏弹出面板 */
+"Retry" = "重试";
+"Other models" = "其他模型";
+"Settings" = "设置";
+"Talk" = "说话";
+"Stop listening" = "停止聆听";
+"Talk: hold %@" = "说话：按住 %@";
+"Ask Freefall to do something" = "让 Freefall 帮你做点什么";
+"to talk from any app" = "说话，在任何 App 里都可以";
+"Instant: “scroll down”" = "即时命令：“scroll down”";
+"Instant commands need no model: %@" = "即时命令不需要模型：%@";
+"Talk shortcut: hold %@, from any app" = "说话快捷键：按住 %@，在任何 App 里都可以";
+"OK" = "好";
+"Change" = "更改";
+"Download…" = "下载…";
+"Later" = "以后";
+"Live mode" = "Live 模式";
+"Listening and watching" = "正在聆听并观察";
+"Talk while it watches and acts" = "它边看边做，你可以随时说话";
+"The Demo model always runs as a dry run (or Guide): it plans and clicks nothing." = "演示模型始终以演练（或指引）方式运行：只做规划，不点击任何东西。";
+"What happened" = "发生了什么";
+"Answer" = "回答";
+"Dismiss" = "关闭";
+"Copy" = "拷贝";
+"Insert" = "插入";
+"Types the answer into the field you were in, through the safety checks, in the current mode." = "把回答输入你刚才所在的输入框，会经过安全检查，并遵循当前模式。";
+"Copy a report" = "拷贝诊断报告";
+"Stop" = "停止";
+"Stop task" = "停止任务";
+"in %@ s" = "%@ 秒后";
+"See all" = "查看全部";
+"Nothing yet. Ask for something above." = "还没有任务。在上方输入你的要求。";
+"History" = "历史记录";
+"Quit" = "退出";
+"Not connected" = "未连接";
+"Connecting" = "正在连接";
+"Not reachable" = "无法连接";
+"Ready" = "就绪";
+"Report copied" = "诊断报告已拷贝";
+"Could not copy" = "无法拷贝";
+"Copied" = "已拷贝";
+
+/* 四种模式 */
+"Dry-run" = "演练";
+"Background" = "后台";
+"Drive" = "操控";
+"Guide" = "指引";
+"Shows what it would do. Nothing is clicked." = "展示它打算做什么，不点击任何东西。";
+"Acts in your apps while you keep working. Your pointer stays put." = "在你的 App 里替你操作，你可以继续干别的，鼠标指针不会移动。";
+"Uses your real mouse and keyboard. Move to take over." = "使用你真实的鼠标和键盘。你一动鼠标就会接管。";
+"Explains, points and draws. You do the clicking; it never acts." = "讲解、指点和画图。点击由你来，它从不动手。";
+"Turn on Allow Drive mode in Settings first" = "请先在“设置”里打开“允许操控模式”";
+
+/* 小伙伴的状态 */
+"Listening" = "正在聆听";
+"Thinking" = "思考中";
+"Working" = "工作中";
+"Waiting for you" = "等你确认";
+"Paused" = "已暂停";
+"Error" = "出错";
+"Idle" = "空闲";
+"Starting" = "正在启动";
+"Now" = "现在";
+"Do it now" = "立即执行";
+
+/* 每一步做了什么 */
+"Typed \"%@\"" = "输入了“%1$@”";
+"Clicked" = "点击了";
+"Double-clicked" = "双击了";
+"Pressed %@" = "按下了 %@";
+"Pressed" = "按下了";
+"Scrolled" = "滚动了";
+"Dragged" = "拖动了";
+"Moved" = "移动了";
+"Waited %@ ms" = "等待了 %@ 毫秒";
+"Said \"%@\"" = "说了“%1$@”";
+"Looked closer" = "仔细查看了";
+"Focused" = "聚焦了";
+"Opened %@" = "打开了 %@";
+"Pointed" = "指了指";
+"Pointed at \"%@\"" = "指向了“%1$@”";
+"Cleared the drawings" = "清除了笔迹";
+"Highlighted" = "高亮了";
+"Highlighted \"%@\"" = "高亮了“%1$@”";
+"Circled" = "圈出了";
+"Circled \"%@\"" = "圈出了“%1$@”";
+"Drew a line" = "画了一条线";
+"Drew a line \"%@\"" = "画了一条线“%1$@”";
+"Drew an arrow" = "画了一个箭头";
+"Drew an arrow \"%@\"" = "画了一个箭头“%1$@”";
+"Drew" = "画了";
+"Drew \"%@\"" = "画了“%1$@”";
+"Marked" = "标记了";
+"Marked \"%@\"" = "标记了“%1$@”";
+"Showed step %@" = "显示了第 %@ 步";
+"Showed step %@ \"%@\"" = "显示了第 %1$@ 步“%2$@”";
+"Labelled" = "加了标注";
+"Labelled \"%@\"" = "加了标注“%1$@”";
+"Showed a note" = "显示了一条备注";
+"Erased a drawing" = "擦除了一处笔迹";
+"Answered" = "给出了回答";
+
+/* 小伙伴的提示：出了什么问题 */
+"Took too long, so I stopped" = "用时太久，我停下了";
+"Stuck on the same step, so I stopped" = "卡在同一步骤，我停下了";
+"Ran out of steps before finishing" = "步骤用完了，还没做完";
+"Done, but I could not confirm it" = "做完了，但我无法确认";
+"That command did not run" = "那条命令没有执行";
+"Insert did not run" = "插入没有执行";
+"Another agent is acting" = "另一个智能体正在操作";
+"Cannot create the acting lock" = "无法创建操作锁";
+"I could not hear that" = "我没听清";
+"Screen capture stopped" = "屏幕捕获已停止";
+"That did not work" = "没有成功";
+"The model refused the key" = "模型拒绝了密钥";
+"The model is busy or out of quota" = "模型繁忙或额度已用完";
+"The model took too long" = "模型响应太慢";
+"Could not reach the model" = "无法连接到模型";
+"Re-enter the key in Settings > Models." = "请在“设置 > 模型”里重新输入密钥。";
+"Wait a minute or pick another model." = "等一分钟，或者换一个模型。";
+"Try again, or pick a faster model." = "请重试，或者换一个更快的模型。";
+"Check your connection or proxy, then try again." = "请检查网络连接或代理，然后重试。";
+
+/* 与大脑服务的连接 */
+"Lost the brain. Reconnecting" = "与大脑服务断开，正在重连";
+"Freefall lost its connection to the brain%@. It is reconnecting by itself (try %@ of %@). Nothing runs until it is back." = "Freefall 与大脑服务的连接中断了%1$@。它正在自动重连（第 %2$@ 次尝试，共 %3$@ 次）。在恢复之前不会执行任何操作。";
+" (%@)" = "（%1$@）";
+"Back online" = "已恢复连接";
+"Freefall is connected to the brain again. A task that was running when the connection dropped was stopped; ask again to run it." = "Freefall 已重新连接到大脑服务。断线时正在运行的任务已被停止；要继续请再提一次。";
+"Can't reach the brain" = "无法连接大脑服务";
+"Freefall could not reach the brain after %@ tries%@. Check Settings > Brain, or ask again to try once more." = "尝试了 %1$@ 次后仍无法连接到 Freefall 的大脑服务%2$@。请检查“设置 > 大脑”，或者再提一次让它重试。";
+
+/* Live 模式 */
+"%@ is picked: Live is off" = "已选择 %@：Live 已关闭";
+"Voice stays on this Mac: Live is off" = "语音留在这台 Mac 上：Live 已关闭";
+"The brain keeps voice local: Live is off" = "大脑服务把语音留在本机：Live 已关闭";
+"To use Live, in Settings > Voice choose Cloud for Speech recognition and turn off Voice stays on this Mac.%@" = "要用 Live，请在“设置 > 语音”里把语音识别选为“云端”，并关闭“语音留在这台 Mac 上”。%1$@";
+"To use Live, choose Cloud instead of %@ in Settings > Voice > Speech recognition.%@" = "要用 Live，请在“设置 > 语音 > 语音识别”里把 %1$@ 换成“云端”。%2$@";
+" Live streams your voice to its model." = "Live 会把你的语音流式发送给它的模型。";
+"To use Live, turn off Voice stays on this Mac in Settings > Voice." = "要用 Live，请在“设置 > 语音”里关闭“语音留在这台 Mac 上”。";
+"To use Live, start the brain with a cloud --stt, or set stt in ~/.config/freefall/config.toml. If you just changed Settings > Voice, try again in a moment." = "要用 Live，请用云端 --stt 启动大脑服务，或在 ~/.config/freefall/config.toml 里设置 stt。如果你刚改过“设置 > 语音”，请稍等片刻再试。";
+
+/* 其他状态提示 */
+"Stopped: the mode changed." = "已停止：模式变了。";
+"Hi, I'm Freefall. Hold the talk keys and tell me what to do." = "你好，我是 Freefall。按住说话快捷键，告诉我你想做什么。";
+"No microphone audio" = "没有麦克风声音";
+"%@ needs a key. Paste it in Settings > Models.%@" = "%1$@ 需要密钥。请在“设置 > 模型”里粘贴。%2$@";
+"%@ needs a key. Paste it in Settings > Models." = "%@ 需要密钥。请在“设置 > 模型”里粘贴。";
+" Or go back and pick the Demo model." = "或者返回并选择演示模型。";
+"Enter a valid ws:// or wss:// address in Settings > Brain." = "请在“设置 > 大脑”里输入有效的 ws:// 或 wss:// 地址。";
+"The first look needs Freefall to start its own brain on this Mac (Settings > Brain)." = "“先看效果”需要 Freefall 能在这台 Mac 上启动自己的大脑服务（“设置 > 大脑”）。";
+"Starting the brain" = "正在启动大脑服务";
+"No brain to talk to: Live is off" = "没有可对话的大脑服务：Live 已关闭";
+"The first look stopped before it finished." = "“先看效果”在完成前停止了。";
+"The dry run stopped before it finished." = "演练在完成前停止了。";
+"Stopped before it finished." = "在完成前停止了。";
+"Microphone stopped: Live is off" = "麦克风已停止：Live 已关闭";
+"Microphone stopped: no sound" = "麦克风已停止：没有声音";
+"Microphone unavailable" = "麦克风不可用";
+"Not connected to the brain." = "尚未连接到大脑服务。";
+"Inserting" = "正在插入";
+"Nothing to insert" = "没有可插入的内容";
+"Dry run: planned, nothing typed" = "演练：只做了规划，没有输入任何内容";
+"Inserted" = "已插入";
+
+/* 快捷键 */
+"Esc is kept for stopping: Esc twice always stops everything." = "Esc 保留用于停止：连按两次 Esc 始终会停止一切操作。";
+"Talk and stop need different shortcuts." = "“说话”和“停止”需要用不同的快捷键。";
+"Add ⌃, ⌥ or ⌘ so normal typing never triggers it." = "请加上 ⌃、⌥ 或 ⌘，这样正常打字时不会误触发。";
+"%@ is used by macOS for %@." = "macOS 已经把 %1$@ 用于“%2$@”。";
+"%@ is already a Freefall shortcut. Each one needs its own keys." = "%1$@ 已经是 Freefall 的快捷键。每个快捷键都需要用不同的按键。";
+"Your talk shortcut is now %@. macOS uses %@ to switch the keyboard input source on this Mac. Change it in Settings > Shortcuts." = "你的说话快捷键现在是 %1$@。在这台 Mac 上，macOS 用 %2$@ 切换键盘输入法。可以在“设置 > 快捷键”里更改。";
+"%@ also switches the keyboard input source on this Mac. Pick another shortcut, for example %@." = "%1$@ 在这台 Mac 上也会切换键盘输入法。请换一个快捷键，例如 %2$@。";
+"Press keys" = "请按下组合键";
+"None" = "无";
+"Finder search" = "访达搜索";
+"Emoji & Symbols" = "表情与符号";
+"the app switcher" = "切换 App";
+"switching windows" = "切换窗口";
+"Log Out" = "注销";
+"Lock Screen" = "锁定屏幕";
+"Force Quit" = "强制退出";
+"Close Window" = "关闭窗口";
+"Hide" = "隐藏";
+"Hide Others" = "隐藏其他";
+"Minimize" = "最小化";
+"Settings in every app" = "所有 App 的“设置”";
+"Full Screen" = "全屏";
+"Save" = "存储";
+"Print" = "打印";
+"New" = "新建";
+"Open" = "打开";
+"Closed" = "已关闭";
+"Find" = "查找";
+"New Tab" = "新标签页";
+"Screenshot" = "截屏";
+"Help" = "帮助";
+"Mission Control" = "调度中心";
+"App Exposé" = "App Exposé";
+"switching Spaces" = "切换空间";
+"Select the previous input source (only with more than one keyboard input source)" = "选择上一个输入源（仅在有两个以上键盘输入源时）";
+"Select the next input source (only with more than one keyboard input source)" = "选择下一个输入源（仅在有两个以上键盘输入源时）";
+"Esc pressed twice" = "连按了两次 Esc";
+
+/* 指针容差 */
+"Sensitive" = "敏感";
+"Standard" = "标准";
+"Assistive" = "辅助";
+"The smallest pointer move stops a task." = "鼠标指针只要轻轻一动就会停止任务。";
+"A short pointer move stops a task." = "鼠标指针移动一小段就会停止任务。";
+"For gamepad, head and other assistive pointers: drift is ignored, a deliberate move still stops a task." = "适用于游戏手柄、头控等辅助指针：忽略漂移，但有意移动仍会停止任务。";
+" Used in Drive and Dry-run." = "用于“操控”和“演练”模式。";
+"The smallest pointer move stops a task.%@" = "%@用于“操控”和“演练”模式。";
+"A short pointer move stops a task.%@" = "%@用于“操控”和“演练”模式。";
+"For gamepad, head and other assistive pointers: drift is ignored, a deliberate move still stops a task.%@" = "%@用于“操控”和“演练”模式。";
+
+/* 登录时启动 */
+"Approve Freefall in System Settings > General > Login Items." = "请在“系统设置 > 通用 > 登录项”里允许 Freefall。";
+"Available once Freefall runs as an app from its bundle." = "Freefall 以 App 形式从其安装包运行后即可使用。";
+"Could not turn on launch at login." = "无法打开“登录时启动”。";
+"Could not turn off launch at login." = "无法关闭“登录时启动”。";
+
+/* 菜单栏菜单与窗口标题 */
+"Check for Updates…" = "检查更新…";
+"Quit Freefall" = "退出 Freefall";
+"Edit" = "编辑";
+"Undo" = "撤销";
+"Redo" = "重做";
+"Cut" = "剪切";
+"Paste" = "粘贴";
+"Select All" = "全选";
+"%@. Hold %@ to talk." = "%1$@。按住 %2$@ 说话。";
+"Freefall: hold %@ to talk. Not sending anything." = "Freefall：按住 %@ 说话。目前不发送任何数据。";
+"Go back to Freefall %@…" = "回退到 Freefall %@…";
+"Settings…" = "设置…";
+"Freefall command box" = "Freefall 命令框";
+"Drawing" = "画笔";
+"Erase this drawing" = "擦除这处笔迹";
+"Erase drawings in this window" = "擦除这个窗口里的笔迹";
+"Erase all drawings" = "擦除所有笔迹";
+
+/* 演示舞台 */
+"No search yet" = "尚未搜索";
+"Follows your cursor" = "跟随你的光标";
+"Rings follow your voice" = "圆环随你的声音起伏";
+"A light shimmer" = "泛起微光";
+"Flies, leaves a trail" = "飞行并留下轨迹";
+"Amber and still" = "琥珀色，静止";
+"Can't find Search" = "找不到“搜索”";
+"One shake, plain words" = "抖动一下，用大白话说明";
+"Landed, verified" = "落地，已核实";
+"System default" = "系统默认";
+"Not connected, using the system default" = "未连接，使用系统默认设备";
+
+/* 时间 */
+"%.1f s" = "%.1f 秒";
+"%.2f s" = "%.2f 秒";
+"%.0f s" = "%.0f 秒";
+"%.0f min" = "%.0f 分钟";
+"%.0f h" = "%.0f 小时";
+", %.1f s of it waiting for you" = "（其中 %.1f 秒在等你）";
+"waited %.1f s for you" = "等你了 %.1f 秒";
+" m" = " 分钟";
+" h" = " 小时";
+"actions" = "个操作";
+
+/* 列表的连接词（“OpenRouter、Google 和 OpenAI”） */
+", " = "、";
+" and " = " 和 ";
+
+/* 弹窗“最近”一栏与选项的无障碍提示 */
+"Recent" = "最近";
+"Choose %@ for %@" = "为%2$@选择“%1$@”";

@@ -1,0 +1,149 @@
+/* 智能体页：先看效果、已登录账号、ChatGPT 计划 */
+"See it work first: try “%@”" = "先看它怎么工作：试试“%@”";
+"Try “%@” again" = "再试一次“%@”";
+"A dry run with no model, no key and no permission: Freefall turns the words into a scroll and shows it. Nothing moves, nothing is captured and nothing leaves this Mac." = "一次演练：不需要模型、密钥和任何权限。Freefall 会把这句话变成一次滚动并演示给你看。什么都不会动，不截取任何内容，也没有任何数据离开这台 Mac。";
+"Starting Freefall on this Mac" = "正在这台 Mac 上启动 Freefall";
+" in %@ ms" = "，用时 %@ 毫秒";
+"Done%@: “%@” became a scroll, with no model. Dry run, nothing moved." = "完成%1$@：“%2$@”变成了滚动操作，全程没有用到模型。这是演练，什么都没有动。";
+"Demo model" = "演示模型";
+"Demo" = "演示";
+"Demo runs on this Mac and never acts. It shows a plan and where it would act. Pick a real model to get work done." = "演示模型在这台 Mac 上运行，从不动手操作。它只会展示计划和准备操作的位置。要真正干活，请选择一个真实模型。";
+"Just looking? Use the Demo model" = "只想随便看看？用演示模型";
+"A scripted model with no key and no network, for a first look" = "按固定脚本运行的模型，不需要密钥，也不联网，适合先看个大概";
+"Signed in on this Mac" = "已在这台 Mac 上登录";
+"Check again" = "重新检测";
+"Asks the Codex, Claude and Antigravity command line tools again whether they are signed in" = "再次询问 Codex、Claude 和 Antigravity 命令行工具是否已登录";
+"Looking for agents signed in on this Mac" = "正在查找这台 Mac 上已登录的智能体工具";
+"No signed-in agent found on this Mac. Set one up below." = "这台 Mac 上没有找到已登录的智能体工具。请在下方设置一个。";
+"Codex is on this Mac but not signed in with ChatGPT. Sign in to use your ChatGPT plan, with no API key." = "这台 Mac 上有 Codex，但还没有登录 ChatGPT。登录后就能使用你的 ChatGPT 订阅计划，不需要 API 密钥。";
+"Freefall only asks each tool whether it is signed in. It never opens their sign-in files." = "Freefall 只会询问各个工具是否已登录，绝不会打开它们的登录文件。";
+"Selected" = "已选择";
+"Not selected" = "未选择";
+"%@: selected" = "%@：已选择";
+"Your ChatGPT plan through the Codex CLI. No API key." = "通过 Codex CLI 使用你的 ChatGPT 订阅计划，不需要 API 密钥。";
+"Anthropic lets only its own apps use a Claude plan. Add an Anthropic API key instead." = "Anthropic 只允许它自家的 App 使用 Claude 订阅计划。请改用 Anthropic API 密钥。";
+"Freefall cannot use Antigravity yet. A Gemini API key works today." = "Freefall 暂时还用不了 Antigravity。目前可以改用 Gemini API 密钥。";
+"Use ChatGPT" = "使用 ChatGPT";
+"Add Anthropic key" = "添加 Anthropic 密钥";
+"Add Gemini key" = "添加 Gemini 密钥";
+
+/* 手动配置 */
+"Configure manually" = "手动配置";
+"An API key, kept in the Keychain, or a model running on this Mac" = "使用保存在钥匙串里的 API 密钥，或者在这台 Mac 上运行的模型";
+"Provider" = "提供商";
+"Local" = "本机";
+"Data stays on this Mac" = "数据留在这台 Mac 上";
+"Data goes to %@" = "数据会发送给 %@";
+"ChatGPT plan: %@" = "ChatGPT 计划：%@";
+"Key saved, not verified" = "密钥已保存（未验证）";
+"Key saved in Keychain" = "密钥已保存在钥匙串中";
+"Replace" = "替换";
+"Paste a new %@ key" = "粘贴新的 %@ 密钥";
+"Paste your %@ key" = "粘贴你的 %@ 密钥";
+"Checked with %@, then saved to the login Keychain, never to a file. Return does this." = "先向 %@ 验证，然后保存到登录钥匙串，绝不会写入文件。按回车键即可。";
+"Checking" = "正在检查";
+"Check and save" = "检查并保存";
+"Check and save key" = "检查并保存密钥";
+"Asks %@ whether the key works (a free request, no screenshot), then saves it to the login Keychain" = "向 %@ 询问这个密钥是否可用（一次免费请求，不含截图），然后保存到登录钥匙串";
+"Save without checking" = "不检查，直接保存";
+"Saves the key to the login Keychain without asking %@" = "不向 %@ 验证，直接把密钥保存到登录钥匙串";
+"Could not save to Keychain. Try again." = "无法保存到钥匙串。请重试。";
+"Get one at %@. Kept as %@ in your login Keychain." = "可以在 %1$@ 获取。它会以 %2$@ 的名称保存在你的登录钥匙串中。";
+"Model" = "模型";
+"Model name" = "模型名称";
+"The model id for %@. The default is fine." = "%@ 的模型 ID。保持默认即可。";
+
+/* 密钥检查结果 */
+"Key checked and saved in the Keychain." = "密钥已验证并保存在钥匙串中。";
+"Key accepted and saved, but the company says it is over its limit or out of credit." = "密钥已接受并保存，但服务商提示已超出限额或余额不足。";
+"The company refused this key. Check it and paste it again." = "服务商拒绝了这个密钥。请检查后重新粘贴。";
+"Could not check the key (no connection?). Save it anyway, or try again." = "无法检查密钥（没有联网？）。可以直接保存，或者重试。";
+"Saved in the Keychain, not verified: your custom base URL could not confirm the key." = "已保存在钥匙串中，但未验证：你自定义的服务地址无法确认这个密钥。";
+
+/* 各提供商的密钥提示 */
+"One key for many models: openrouter.ai/keys" = "一个密钥可用多种模型：openrouter.ai/keys";
+"Runs on this Mac with Ollama, no key needed" = "通过 Ollama 在这台 Mac 上运行，不需要密钥";
+"Uses your own Codex CLI (codex login), no API key" = "使用你自己的 Codex CLI（codex login），不需要 API 密钥";
+"A scripted model for a first look: no key, no network" = "用于初次体验的脚本化模型：不需要密钥，也不联网";
+"Ollama on this Mac. No key, no cloud. Install Ollama, then run ollama pull %@ once in Terminal%@. Freefall never downloads it for you." = "在这台 Mac 上使用 Ollama，不需要密钥，也不经过云端。请先安装 Ollama，然后在“终端”里运行一次 ollama pull %1$@%2$@。Freefall 不会替你下载模型。";
+" (a 3.3 GB download)" = "（需要下载 3.3 GB）";
+
+/* 模型选择提示 */
+"Use my ChatGPT plan" = "使用我的 ChatGPT 计划";
+"Use %@" = "使用 %@";
+"Pick a real model" = "选择一个真实模型";
+"This is the Demo model. It is a scripted demo: it shows a plan and where it would act, but it never clicks or types. Pick a real model to get work done.%@" = "这是演示模型。它按固定脚本演示：会展示计划和准备操作的位置，但绝不会点击或输入。要真正干活，请选择一个真实模型。%1$@";
+"%@ needs a key before it can work.%@" = "%1$@ 需要先配置密钥才能工作。%2$@";
+" You are signed in to ChatGPT in the Codex CLI, so Freefall can use that plan with no API key." = "你已经在 Codex CLI 里登录了 ChatGPT，所以 Freefall 可以直接使用这个计划，不需要 API 密钥。";
+" Your %@ key is already saved." = "你的 %@ 密钥已经保存。";
+" Paste it in Settings > Models, or pick another model." = "请在“设置 > 模型”里粘贴，或者换一个模型。";
+" It failed a safety check, so it is never a default." = "它没有通过某项安全检查，因此不会被选为默认模型。";
+
+/* ChatGPT 计划 */
+"ChatGPT plan" = "ChatGPT 计划";
+"Plans with your ChatGPT plan through the Codex CLI you signed in with. No API key; Freefall only runs the CLI and never reads your Codex sign-in." = "通过你已登录的 Codex CLI，用你的 ChatGPT 订阅计划来规划。不需要 API 密钥；Freefall 只运行这个命令行工具，绝不会读取你的 Codex 登录信息。";
+"Checking for the Codex CLI" = "正在检测 Codex CLI";
+"Codex CLI not found. Install it, then run codex login in Terminal." = "没有找到 Codex CLI。请先安装，然后在“终端”里运行 codex login。";
+"Codex CLI found, signed in with ChatGPT." = "已找到 Codex CLI，并且已登录 ChatGPT。";
+"Codex is signed in with an API key, not a ChatGPT plan. Sign in with ChatGPT to use the plan." = "Codex 目前是用 API 密钥登录的，不是 ChatGPT 计划。请用 ChatGPT 登录才能使用计划。";
+"Codex CLI found but not signed in. Sign in with ChatGPT to use the plan." = "已找到 Codex CLI，但尚未登录。请用 ChatGPT 登录才能使用计划。";
+"Codex CLI found; could not tell if it is signed in." = "已找到 Codex CLI，但无法确认是否已登录。";
+"Sign-in cancelled." = "已取消登录。";
+"Sign-in took longer than 3 minutes, so it stopped. Try again." = "登录超过 3 分钟仍未完成，已停止。请重试。";
+"Codex is still signed in with an API key. Pick \"Sign in with ChatGPT\" on the page." = "Codex 仍在使用 API 密钥登录。请在网页上选择“Sign in with ChatGPT”。";
+"Codex could not finish signing in (exit %@). Try again." = "Codex 未能完成登录（退出码 %1$@）。请重试。";
+"Codex did not report a ChatGPT sign-in. Try again." = "Codex 没有报告 ChatGPT 登录成功。请重试。";
+"Finish signing in on the page Codex opened in your browser." = "请在 Codex 于浏览器中打开的页面上完成登录。";
+"Cancel" = "取消";
+"No page opened? Open the sign-in page" = "没有打开页面？打开登录页";
+"Try again" = "重试";
+"Sign in with ChatGPT" = "用 ChatGPT 登录";
+"Runs codex login for you, then switches Freefall to your ChatGPT plan. Codex opens its sign-in page and keeps its own sign-in; Freefall never sees it." = "替你运行 codex login，然后把 Freefall 切换到你的 ChatGPT 计划。Codex 会打开它的登录页并自行保管登录状态，Freefall 看不到它。";
+
+/* 语音页 */
+"Hold" = "按住";
+"to talk, in any app." = "说话，在任何 App 里都可以。";
+"Hold %@ to talk, in any app. Change it in Settings > Shortcuts." = "按住 %@ 说话，在任何 App 里都可以。可以在“设置 > 快捷键”里更改。";
+"Also speak replies" = "同时朗读回复";
+"Off by default. Answers are always written on screen; this reads them out loud too." = "默认关闭。回复始终会以文字显示在屏幕上；打开后还会朗读出来。";
+"Turns spoken replies on or off. Answers stay written on screen either way." = "打开或关闭语音朗读。无论哪种情况，回复都会以文字显示。";
+"Reply voice" = "朗读声音";
+"On this Mac" = "在这台 Mac 上";
+"Play a test reply" = "试听一段回复";
+"Speaks one sample line in the chosen voice. No microphone needed." = "用所选声音朗读一句示例。不需要麦克风。";
+"Spoken on this Mac. Nothing leaves it." = "在这台 Mac 上朗读，不会有任何数据外传。";
+"Each reply's text goes to OpenAI." = "每条回复的文字会发送给 OpenAI。";
+"Needs an OpenAI key. Until then it speaks on this Mac." = "需要 OpenAI 密钥。在此之前会在这台 Mac 上朗读。";
+"Speech to text" = "语音识别";
+"On-device speech needs Python 3.12 or 3.13 in this brain. You can still use the cloud, or set it up later in Settings > Voice." = "本机语音识别需要这个大脑服务使用 Python 3.12 或 3.13。你仍然可以使用云端，或者以后在“设置 > 语音”里配置。";
+"On-device speech is not part of this brain. Freefall.dmg includes it. You can still use the cloud." = "这个大脑服务没有安装本机语音识别组件（Freefall.dmg 里自带）。你仍然可以使用云端。";
+"Nothing downloads until you pick a model. You can continue without one and pick it later in Settings > Voice." = "在你选择模型之前不会下载任何东西。可以先继续，以后在“设置 > 语音”里再选。";
+"Your voice stays on this Mac, so Live mode stays off. The text of what you say still goes to your model." = "你的语音会留在这台 Mac 上，因此 Live 模式保持关闭。你说的话转成的文字仍会发送给你选择的模型。";
+"Recommended · %@" = "推荐 · %@";
+"Downloading %@%" = "正在下载 %1$@%%";
+"Download" = "下载";
+"In use" = "使用中";
+"Use" = "使用";
+"The download stopped. Try again." = "下载已中断。请重试。";
+"Cloud" = "云端";
+"No download. Your voice goes with your request, to the companies you agreed to." = "无需下载。你的语音会随请求一起发送给你已同意的公司。";
+"Download progress" = "下载进度";
+"Download %@" = "下载%@";
+"Downloads %@ once from Hugging Face, checks every file, then keeps your voice on this Mac" = "从 Hugging Face 下载一次 %@，逐个文件校验，之后你的语音就只留在这台 Mac 上";
+"Cancel download" = "取消下载";
+"Stops the %@ download. Nothing half-downloaded is kept." = "停止下载 %@。未下完的内容不会保留。";
+"%@: in use" = "%@：使用中";
+"Already on this Mac. Turns your speech into text here." = "已经在这台 Mac 上。会在这里把你的语音转成文字。";
+"Cloud speech to text: in use" = "云端语音识别：使用中";
+"Use cloud speech to text" = "使用云端语音识别";
+"Sends your voice with your request instead of keeping it on this Mac" = "把你的语音随请求一起发送，而不是留在这台 Mac 上";
+
+/* 本机语音模型 */
+"Recommended. Accurate and quick, 25 European languages." = "推荐。准确又快速，支持 25 种欧洲语言（不含中文）。";
+"Fastest, but misses more words. English, French, German or Spanish. Uses your Mac's language by default." = "速度最快，但漏词较多。支持英语、法语、德语或西班牙语（不含中文）。默认使用你 Mac 的系统语言。";
+"Smallest, 99 languages. About 2 s a sentence on an Intel Mac; weak on single words." = "体积最小，支持 99 种语言（含中文）。Intel Mac 上每句约需 2 秒；对单个词的识别较弱。";
+"Accurate, 99 languages. Slow without a recent Mac: about 10 s a sentence on Intel. Uses up to 4 GB of memory." = "准确，支持 99 种语言（含中文）。旧款 Mac 上较慢：Intel 每句约需 10 秒。最多占用 4 GB 内存。";
+
+/* 引导页里开关旁的文字 */
+"On" = "开";
+"Off" = "关";

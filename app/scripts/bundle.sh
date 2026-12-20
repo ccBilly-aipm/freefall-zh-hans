@@ -119,6 +119,9 @@ make_app() {
     # provider), read by the app for its defaults and the Models page.
     cp ../src/freefall/model_picks.json "$app/Contents/Resources/model_picks.json"
   fi
+  # UI languages: <lang>.lproj/Localizable.strings (text looked up by its English wording,
+  # FreefallCore/Localized.swift) and InfoPlist.strings (the permission prompts).
+  for lproj in Resources/*.lproj; do cp -R "$lproj" "$app/Contents/Resources/"; done
   printf 'APPL????' > "$app/Contents/PkgInfo"
   if [ -n "$SIGN_ID" ]; then
     sign --force --options runtime "$TIMESTAMP" --entitlements "$ents" --sign "$SIGN_ID" "$app"

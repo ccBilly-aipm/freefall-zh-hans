@@ -1,4 +1,5 @@
 import AppKit
+import FreefallCore
 import SwiftUI
 
 /// Transparent panel covering one screen at screen-saver level. Click-through
@@ -159,7 +160,7 @@ struct InkLayer: View {
                 case "label":
                     Self.label(&c, ink.text ?? "", near: r, size: size, color: ink.color)
                 case "text":
-                    c.draw(c.resolve(Text(ink.text ?? "").font(Theme.Typography.headline).foregroundColor(ink.color)),
+                    c.draw(c.resolve(Text(L(ink.text ?? "")).font(Theme.Typography.headline).foregroundColor(ink.color)),
                            at: CGPoint(x: r.midX, y: r.midY))
                 default:  // rect (inspect)
                     c.stroke(Path(roundedRect: r, cornerRadius: 6), with: .color(ink.color),
@@ -187,7 +188,7 @@ struct InkLayer: View {
     /// A bubble below the target (above it near the bottom edge), kept on screen.
     static func label(_ c: inout GraphicsContext, _ text: String, near r: CGRect, size: CGSize, color: Color) {
         guard !text.isEmpty else { return }
-        let t = c.resolve(Text(text).font(Theme.Typography.headline).foregroundColor(.white))
+        let t = c.resolve(Text(L(text)).font(Theme.Typography.headline).foregroundColor(.white))
         let m = t.measure(in: CGSize(width: 280, height: 60))
         let w = m.width + 20, h = m.height + 10
         let below = r.maxY + 10 + h < size.height

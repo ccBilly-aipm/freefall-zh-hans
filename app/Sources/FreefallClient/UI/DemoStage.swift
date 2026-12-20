@@ -1,4 +1,5 @@
 import AppKit
+import FreefallCore
 import SwiftUI
 
 /// A self-contained backdrop for overlay demos and screenshots: an Altitude
@@ -22,7 +23,7 @@ public struct DemoStageView: View {
                 HStack(spacing: 8) {
                     HStack(spacing: 6) {
                         Image(systemName: "magnifyingglass").font(.system(size: 11)).foregroundStyle(.gray)
-                        Text(card.query.isEmpty ? "Search" : card.query)
+                        Text(L(card.query.isEmpty ? "Search" : card.query))
                             .font(Theme.Typography.body)
                             .foregroundStyle(card.query.isEmpty ? Color.gray : Color(nsColor: NSColor(hex: 0x15171C)))
                         Spacer()
@@ -36,7 +37,7 @@ public struct DemoStageView: View {
                         .background(RoundedRectangle(cornerRadius: 7).fill(Color(nsColor: NSColor(hex: 0xF2F3F5))))
                         .overlay(RoundedRectangle(cornerRadius: 7).stroke(Color.black.opacity(0.12), lineWidth: 0.5))
                 }
-                Text(card.result).font(Theme.Typography.mono).foregroundStyle(Color(nsColor: NSColor(hex: 0x5A606C)))
+                Text(L(card.result)).font(Theme.Typography.mono).foregroundStyle(Color(nsColor: NSColor(hex: 0x5A606C)))
                 Spacer()
             }
             .padding(16)
@@ -91,8 +92,8 @@ public struct BuddySheetView: View {
                         }
                         .frame(height: 120)
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(s.0 == .error ? "Error" : s.1).font(Theme.Typography.headline).foregroundStyle(Theme.Palette.ink)
-                            Text(s.2).font(Theme.Typography.callout).foregroundStyle(Theme.Palette.ink2)
+                            Text(L(s.0 == .error ? "Error" : s.1)).font(Theme.Typography.headline).foregroundStyle(Theme.Palette.ink)
+                            Text(L(s.2)).font(Theme.Typography.callout).foregroundStyle(Theme.Palette.ink2)
                         }
                         .frame(maxWidth: .infinity, minHeight: 40, maxHeight: 40, alignment: .topLeading)
                         .padding(10)

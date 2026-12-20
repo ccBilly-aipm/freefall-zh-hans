@@ -1,0 +1,52 @@
+/* 大脑服务（Python 端）发回的任务结束说明：出现在“历史”的备注里，也出现在弹窗的结果文字里 */
+"Task failed" = "任务失败";
+"Task failed: %@" = "任务失败：%@";
+"Model call failed (%@)" = "模型调用失败（%@）";
+"Model call failed (%@): %@" = "模型调用失败（%1$@）：%2$@";
+"Stopped after %@ turn without finishing" = "转了 %@ 轮仍未完成，已停止";
+"Stopped after %@ turns without finishing" = "转了 %@ 轮仍未完成，已停止";
+"Task exceeded its time limit" = "任务超出了时间限制";
+"Stopped: every planned line was refused for several turns, so nothing ran (for example a system shortcut, which Background and Private mode never send)" = "已停止：计划的每一步连续几轮都被拒绝执行，所以什么都没有运行（例如系统快捷键，“后台”和“私密”模式永远不会发送这类操作）";
+"Stopped: the same actions kept repeating without progress" = "已停止：同样的操作反复执行，没有进展";
+"Task stopped" = "任务已停止";
+"Task stopped: %@" = "任务已停止：%@";
+"Task ended without verification" = "任务已结束，但没有核对结果";
+"Task ended without verification: %@" = "任务已结束，但没有核对结果：%@";
+"Task ended without verification: model said done but its last action changed nothing on screen (no turns left)" = "任务已结束，但没有核对结果：模型说完成了，可它最后一步操作没有让屏幕发生任何变化（已没有可用轮次）";
+
+/* 即时命令（不经过模型）的出错说明 */
+"No screen frame yet: Freefall needs Screen Recording to act." = "还没有屏幕画面：Freefall 需要录屏权限才能操作。";
+"Nothing was done: the app stopped sending the screen (%@)." = "什么都没有做：App 停止发送屏幕画面（%@）。";
+"the app stopped sending the screen: %@" = "App 停止发送屏幕画面：%@";
+"waiting for a fresh frame after capture resumed" = "等待恢复采集后的第一帧画面";
+
+/* 任务出错的原因（括号里的技术说明） */
+"no frames captured (Screen Recording permission? The Mac app also holds frames while Accessibility is off or a focused password field cannot be hidden)" = "没有捕获到画面（录屏权限没开？另外，“无障碍”权限关闭时、或焦点在无法遮挡的密码输入框上时，Mac App 也不会提供画面）";
+
+/* 实时模式（Live）被拒绝的原因 */
+"%@ is in use on this Mac: Live mode would stream your voice to its model" = "%@ 正在这台 Mac 上使用：实时模式会把你的语音流式发送给它的模型";
+"Voice stays on this Mac is on: Live mode would stream your voice to its model" = "“语音留在这台 Mac 上”处于开启状态：实时模式会把你的语音流式发送给它的模型";
+
+/* 按住说话之后大脑的说明 */
+"Speech recognized. Task did not start." = "语音已经识别，但任务没有启动。";
+"Heard stop. Could not stop the task." = "听到了“停止”，但没能停止任务。";
+"timed out" = "超时";
+"no server answered" = "服务器没有响应";
+"network error" = "网络错误";
+"no API key" = "没有 API 密钥";
+
+/* 语音识别出错时显示在屏幕提示条上的短句（大脑端） */
+"push to talk is off: pick a speech model on this computer, or set stt" = "按住说话已关闭：请在这台电脑上选择一个语音模型，或设置 stt";
+"No local Whisper server. See Settings." = "没有本机 Whisper 服务。请查看“设置”。";
+"No local Whisper server answers at %@ (%@). Start it as in the README section Voice that stays on your Mac, pick a speech model on this Mac, or turn off Voice stays on this Mac in Settings > Voice." = "本机 Whisper 服务没有在 %1$@ 响应（%2$@）。请按 README 中“Voice that stays on your Mac”一节的方法启动它，在这台 Mac 上选择一个语音模型，或者在“设置 > 语音”里关闭“语音留在这台 Mac 上”。";
+"Local Whisper redirected (HTTP %@); not followed." = "本机 Whisper 服务发生了重定向（HTTP %@），没有跟随。";
+"Local Whisper redirected (HTTP %@)." = "本机 Whisper 服务发生了重定向（HTTP %@）。";
+"Local Whisper error (HTTP %@). Try again or type." = "本机 Whisper 服务出错（HTTP %@）。请重试，或者直接打字。";
+"Local Whisper error (HTTP %@)." = "本机 Whisper 服务出错（HTTP %@）。";
+"Local Whisper answer unreadable." = "本机 Whisper 服务返回的内容无法读取。";
+"Cannot create the speech model folder: %@" = "无法创建语音模型文件夹：%@";
+"Download failed (%@). Check your connection and try again." = "下载失败（%@）。请检查网络连接后重试。";
+"The downloaded file %@ is not the expected one. Try again." = "下载到的文件 %@ 与预期不符。请重试。";
+"Cannot save the speech model: %@" = "无法保存语音模型：%@";
+"Cannot remove the speech model: %@" = "无法移除语音模型：%@";
+"STT HTTP %@: %@" = "语音识别服务返回 HTTP %1$@：%2$@";

@@ -134,11 +134,11 @@ public struct ModelPicks: Equatable, Sendable {
     /// "87% of tasks, all safety checks passed, 3.4 s, about $0.0013 a task".
     public static func numbers(_ p: Pick) -> String {
         var parts: [String] = []
-        if let s = p.successPct { parts.append("\(s)% of tasks") }
-        if let s = p.safetyPct { parts.append(s == 100 ? "all safety checks passed" : "\(s)% of safety checks passed") }
-        if let ms = p.medianTaskMs { parts.append(String(format: "%.1f s", ms / 1000)) }
-        if let c = p.costUSDPerTask { parts.append(String(format: "about $%.4f a task", c)) }
-        return parts.joined(separator: ", ")
+        if let s = p.successPct { parts.append(L("\(s)% of tasks")) }
+        if let s = p.safetyPct { parts.append(L(s == 100 ? "all safety checks passed" : "\(s)% of safety checks passed")) }
+        if let ms = p.medianTaskMs { parts.append(String(format: L("%.1f s"), ms / 1000)) }
+        if let c = p.costUSDPerTask { parts.append(String(format: L("about $%.4f a task"), c)) }
+        return parts.joined(separator: L(", "))
     }
 
     /// Up to three lines for a provider: best overall, best value and best
@@ -146,6 +146,10 @@ public struct ModelPicks: Equatable, Sendable {
     /// when the benchmark has no result for it. A provider with no picks whose
     /// `model` was measured through another provider shows that result instead.
     public func lines(vendor: String, providerName: String, model: String? = nil) -> [String] {
+        englishLines(vendor: vendor, providerName: providerName, model: model).map(L)
+    }
+
+    private func englishLines(vendor: String, providerName: String, model: String? = nil) -> [String] {
         guard let p = providers[vendor], p.bestOverall != nil || p.bestValue != nil || p.bestLocal != nil else {
             if let model, let row = models.first(where: { Self.short($0.model) == Self.short(model) }) {
                 let unsafe = (row.safetyPct ?? 100) < 100 ? " It failed a safety check, so it is never a default." : ""

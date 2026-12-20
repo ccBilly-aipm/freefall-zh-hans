@@ -1,0 +1,220 @@
+/* 设置：各页名称 */
+"General" = "通用";
+"Models" = "模型";
+"Safety" = "安全";
+"Shortcuts" = "快捷键";
+"Privacy" = "隐私";
+"About" = "关于";
+"Brain" = "大脑";
+
+/* 行为 */
+"Behaviour" = "行为";
+"Input mode" = "输入模式";
+"Speed" = "速度";
+"Careful" = "谨慎";
+"Fast" = "快速";
+"Careful waits for the screen to settle after every step." = "“谨慎”会在每一步之后等屏幕稳定下来再继续。";
+"Show the buddy" = "显示小伙伴";
+"Follow my cursor when idle" = "空闲时跟随我的光标";
+"Drawing on screen" = "在屏幕上画图";
+"Let Freefall draw on my screen" = "允许 Freefall 在我的屏幕上画图";
+"Boxes, arrows, numbered steps, notes and written answers. Esc clears them; click one to dismiss it." = "方框、箭头、编号步骤、备注和文字回答。按 Esc 清除；点一下某一条即可关掉它。";
+"Let the model see its drawings" = "让模型看到它画的图";
+"On: the drawings are in the screenshots, so the model can check where it drew. Private mode never includes them." = "打开后，截图里会包含这些笔迹，模型就能核对自己画在了哪里。私密模式从不包含它们。";
+"Pointer speed" = "指针速度";
+"Slow" = "慢速";
+"Normal" = "正常";
+
+/* 初始设置 */
+"Setup" = "初始设置";
+"Onboarding" = "新手引导";
+"Run onboarding again" = "重新运行新手引导";
+"Opens the first-run setup from the start. Your settings and consent stay." = "从头打开首次运行的设置流程。你的设置和同意记录都会保留。";
+
+/* 安全 */
+"Ask before sending, deleting, paying or entering a password" = "在发送、删除、付款或输入密码前先询问";
+"Off: Freefall asks only before quitting an app or closing a window or tab." = "关闭后：Freefall 只在退出 App 或关闭窗口、标签页之前询问。";
+"Countdown" = "倒计时";
+"How long a confirmation waits. If you don't choose Now, Freefall does not do it." = "确认提示等待的时间。如果你不点“现在”，Freefall 就不会执行。";
+"Allow Drive mode" = "允许操控模式";
+"Drive uses your real mouse and keyboard. Press Esc twice to stop." = "“操控”模式会使用你真实的鼠标和键盘。连按两次 Esc 即可停止。";
+"Esc twice, always on" = "连按两次 Esc（始终开启）";
+"Pointer tolerance" = "指针容差";
+
+/* 大脑服务与模型 */
+"Start the brain automatically" = "自动启动大脑服务";
+"When nothing answers at a local brain URL, Freefall starts one with your model and keys." = "当本地大脑服务地址没有响应时，Freefall 会用你的模型和密钥自己启动一个。";
+"Provider and model" = "提供商与模型";
+"API keys" = "API 密钥";
+"Key" = "密钥";
+"Saved in Keychain" = "已保存在钥匙串中";
+"Paste the key" = "粘贴密钥";
+"Save" = "存储";
+"Keys stay in your login Keychain. Freefall hands the selected model's key (and the OpenAI key, for voice) only to the brain it starts on this Mac, as that process's environment: never over the network, never to files or logs. Saving a key or changing the model restarts that brain. A brain you start yourself, or a remote one, uses its own environment." = "密钥保存在你的登录钥匙串里。Freefall 只把你所选模型的密钥（以及用于语音的 OpenAI 密钥）交给它在这台 Mac 上启动的那个大脑服务，方式是作为该进程的环境变量：绝不会通过网络传输，也绝不会写入文件或日志。保存密钥或更换模型会重启这个大脑服务。你自己启动的、或远程的大脑服务，使用它自己的环境变量。";
+
+/* 隐私 */
+"What leaves your Mac" = "哪些数据会离开你的 Mac";
+"What the model sees" = "模型能看到什么";
+"Let the model see Freefall" = "让模型看到 Freefall";
+"Off: the buddy, pills and popover are hidden from screen capture." = "关闭时：小伙伴、提示条和弹出面板都不会出现在屏幕捕获里。";
+"Every window on the display you are using streams to the model while Freefall runs, plus your voice and the text of the app you are using." = "Freefall 运行期间，你所用显示器上的每个窗口都会流式发送给模型，另外还有你的语音和你正在使用的 App 中的文字。";
+"Only that app's windows are sent; everything else is blacked out, and Freefall reads and acts in that app only." = "只发送那个 App 的窗口，其余部分显示为黑色，而且 Freefall 只读取并操作那个 App。";
+"Choose a running app" = "选择一个正在运行的 App";
+
+/* 快捷键 */
+"Keys" = "快捷键";
+"Push to talk (hold)" = "按住说话";
+"Open the command box" = "打开命令框";
+"Stop everything" = "停止一切操作";
+"Also stop with" = "也可以用它来停止";
+"Confirm / cancel" = "确认 / 取消";
+"Esc twice always stops everything and cannot be changed. Shortcuts macOS already uses (Spotlight, screenshots, app switching and others) are refused." = "连按两次 Esc 始终会停止一切操作，这一项无法更改。macOS 已经占用的快捷键（聚焦搜索、截屏、切换 App 等）会被拒绝。";
+"Restore ⌃Space" = "恢复为 ⌃Space";
+
+/* 语音 */
+"System default" = "系统默认";
+"Not connected (system default)" = "未连接（系统默认）";
+"Format" = "格式";
+"24 kHz mono, 40 ms chunks" = "24 kHz 单声道，40 ms 分块";
+"The microphone opens while you hold the talk keys, and stays open while Live is on. A chosen microphone that is unplugged falls back to the system default." = "按住说话快捷键时麦克风开启，Live 开启期间保持开启。所选麦克风被拔掉时，会改用系统默认设备。";
+"Voice stays on this Mac" = "语音留在这台 Mac 上";
+"Your speech is turned into text by a Whisper server on this Mac (%@), never sent to a cloud service. The text of your request still goes to the model you picked. Live mode stays off while this is on, because it streams your voice to its model. Set up the server once: the README section Voice that stays on your Mac." = "你的语音由这台 Mac 上的 Whisper 服务（%@）转成文字，绝不会发送给云端服务。你的请求文字仍会发送给你选择的模型。此选项打开期间 Live 模式保持关闭，因为 Live 会把你的语音流式发送给它的模型。只需配置一次该服务，方法见 README 的“Voice that stays on your Mac”一节。";
+"%@ is picked below, in Speech recognition. Live mode stays off while it is, even with this switch off." = "下方“语音识别”里已选择 %@。只要它保持选中，Live 模式就会保持关闭，即使这个开关是关的。";
+"Language" = "语言";
+"The language you speak. It goes to speech to text and tells the model how to read your request. Applies to the brain Freefall starts." = "你说的语言。它会传给语音识别，并告诉模型该如何理解你的请求。适用于 Freefall 自己启动的大脑服务。";
+"Detect automatically" = "自动检测";
+"English" = "英语";
+"Spanish" = "西班牙语";
+"French" = "法语";
+"German" = "德语";
+"Portuguese (Brazil)" = "葡萄牙语（巴西）";
+"Arabic" = "阿拉伯语";
+"Hindi" = "印地语";
+"Chinese" = "中文";
+"Japanese" = "日语";
+"Korean" = "韩语";
+"Russian" = "俄语";
+"Spoken replies" = "语音朗读回复";
+"Speak replies" = "朗读回复";
+"Voice engine" = "语音引擎";
+"OpenAI (cloud)" = "OpenAI（云端）";
+"Default" = "默认";
+"Rate" = "语速";
+"Speech rate" = "语速";
+"Test" = "试听";
+"Speaks one sample line in the chosen voice. No microphone needed." = "用所选声音朗读一句示例。不需要麦克风。";
+"Spoken on this Mac: no key, nothing leaves your computer. The talk keys or Esc stop it at once." = "在这台 Mac 上朗读：不需要密钥，不会有任何数据离开你的电脑。按说话快捷键或 Esc 可立即停止。";
+"Each reply's text goes to OpenAI with your OpenAI key and plays as it streams. The talk keys or Esc stop it at once." = "每条回复的文字会用你的 OpenAI 密钥发送给 OpenAI，并边生成边播放。按说话快捷键或 Esc 可立即停止。";
+"Needs an OpenAI key (Settings > Models). Until then replies are spoken on this Mac." = "需要 OpenAI 密钥（“设置 > 模型”）。在此之前，回复会在这台 Mac 上朗读。";
+"Speech recognition" = "语音识别";
+"Understand speech with" = "语音识别引擎";
+"Models on this Mac" = "这台 Mac 上的模型";
+"On-device speech is not part of this brain. Freefall.dmg includes it; for a source install with Python 3.12 or 3.13, run in the Freefall folder: make app" = "这个大脑服务没有安装本机语音识别组件。Freefall.dmg 里自带；如果是从源码安装且 Python 为 3.12 或 3.13，请在 Freefall 文件夹里运行：make app";
+"On-device speech needs Python 3.12 or 3.13. Install Python 3.13, delete the .venv folder in the Freefall folder, then run: make app" = "本机语音识别需要 Python 3.12 或 3.13。请安装 Python 3.13，删除 Freefall 文件夹里的 .venv 文件夹，然后运行：make app";
+"Cloud" = "云端";
+"Parakeet v3" = "Parakeet v3";
+"Canary 180M Flash" = "Canary 180M Flash";
+"Whisper Small" = "Whisper Small";
+"Whisper Turbo" = "Whisper Turbo";
+
+/* 启动与更新 */
+"Startup" = "启动";
+"Check for updates once a day" = "每天检查一次更新";
+"Asks GitHub for a newer signed release and only tells you; nothing downloads without your OK. Off: Freefall checks only when you pick Check for Updates in the menu-bar icon's right-click menu." = "向 GitHub 询问是否有更新的签名版本，只告诉你；没有你的同意不会下载任何东西。关闭时：只有当你在菜单栏图标的右键菜单里选择“检查更新…”时才会检查。";
+
+/* 记忆 */
+"Memory" = "记忆";
+"Remember my recent tasks and preferences" = "记住我近期的任务和偏好";
+"Kept only on this Mac in ~/.freefall/memory.json (readable by you alone). A short summary goes to the model you picked with each request, so it plans with your context. Nothing else leaves the Mac." = "只保存在这台 Mac 的 ~/.freefall/memory.json 中（只有你能读取）。每次请求会向你选择的模型发送一段简短摘要，让它结合你的上下文来规划。除此之外没有数据离开这台 Mac。";
+"Nothing remembered yet." = "还没有记住任何内容。";
+"Preference" = "偏好";
+"Task" = "任务";
+"Clear memory" = "清除记忆";
+
+/* 针对单个 App 的备注 */
+"Notes for one app" = "针对单个 App 的备注";
+"Instructions the model follows in one app only, such as how to sign emails in your mail app. An app's notes are sent only with requests while that app is the one Freefall works in or the one in front, never for other apps. They never turn confirmations off." = "只让模型在某一个 App 里遵守的指示，比如在邮件 App 里邮件该怎么署名。只有当某个 App 是 Freefall 正在操作或最前面的 App 时，它的备注才会随请求一起发送，绝不会用于其他 App。备注永远不会关闭确认提示。";
+"Notes are off in the brain's config (app_notes = false), so none are sent." = "大脑服务的配置里已关闭备注（app_notes = false），因此不会发送任何备注。";
+"Remove" = "移除";
+"App" = "App";
+"Note" = "备注";
+"One line, up to 200 characters" = "一行，最多 200 个字符";
+"Add note" = "添加备注";
+"Remove all notes" = "移除所有备注";
+"Every note for this app is deleted. This cannot be undone." = "这个 App 的所有备注都会被删除。此操作无法撤销。";
+
+/* 关于 */
+"Version %@. Open source, model-agnostic." = "版本 %@。开源，不绑定任何模型。";
+"Something not working?" = "有问题？";
+
+/* 历史记录 */
+"Search tasks" = "搜索任务";
+"No tasks yet" = "还没有任务";
+"No tasks match your search" = "没有符合搜索的任务";
+"Replay in Dry-run" = "以演练模式重放";
+"Copy log" = "拷贝日志";
+"Waited for you" = "等待你";
+"Today" = "今天";
+"Yesterday" = "昨天";
+"Earlier" = "更早";
+
+/* 更新 */
+"Checking for Updates…" = "正在检查更新…";
+"Download Freefall %@…" = "下载 Freefall %@…";
+"Downloading Freefall %@… %@" = "正在下载 Freefall %1$@… %2$@";
+"Restart to Install Freefall %@…" = "重启以安装 Freefall %@…";
+"Installing…" = "正在安装…";
+"Freefall %@ is available (you have %@)." = "Freefall %1$@ 已发布（你当前是 %2$@）。";
+"Freefall %@ is available (you have %@). Download?" = "Freefall %1$@ 已发布（你当前是 %2$@）。要下载吗？";
+"%@ from GitHub. Freefall checks its signature before anything is installed." = "从 GitHub 下载 %@。安装任何内容之前，Freefall 都会先校验签名。";
+"Release notes" = "发行说明";
+"Restart" = "重新启动";
+"Freefall %@ is downloaded and verified. Freefall quits and opens again." = "Freefall %@ 已下载并校验通过。Freefall 将退出并重新打开。";
+"Ready. Restart and install?" = "已就绪。要重新启动并安装吗？";
+"macOS is running Freefall from a temporary copy. Move Freefall to Applications, open it from there, then check again." = "macOS 正在从临时副本运行 Freefall。请把 Freefall 移到“应用程序”文件夹，从那里打开后再检查一次。";
+"Go back to Freefall %@?" = "要回退到 Freefall %@ 吗？";
+"Freefall %@'s brain did not start twice in a row. Going back restores the version you had before the update." = "Freefall %@ 的大脑服务连续两次没能启动。回退会恢复到更新之前的版本。";
+"Go back to %@" = "回退到 %@";
+"Keep %@" = "保留 %@";
+"Freefall could not update" = "Freefall 无法更新";
+"View releases" = "查看发行版本";
+"Freefall could not read the update check's answer. Try again later." = "Freefall 无法读取更新检查的结果。请稍后再试。";
+"Freefall is up to date." = "Freefall 已是最新版本。";
+"This build cannot verify updates." = "这个构建无法验证更新。";
+"There is no build for this Mac." = "没有适用于这台 Mac 的构建。";
+"The update would not be newer than %@, so it was refused." = "这次更新并不比 %@ 新，因此已被拒绝。";
+"The update check did not finish. Try again later." = "更新检查没有完成。请稍后再试。";
+"The download did not finish. Try again later." = "下载没有完成。请稍后再试。";
+"Stop the current task first. Freefall restarts to install the update." = "请先停止当前任务。Freefall 需要重新启动才能安装更新。";
+"This build is not notarized. Freefall checked the signed update manifest and the download's SHA-256 instead. After the restart, macOS will ask you to allow Screen Recording, Accessibility and Microphone again." = "这个构建没有经过公证。Freefall 改为校验了签名的更新清单和下载文件的 SHA-256。重新启动后，macOS 会再次要求你允许录屏、无障碍和麦克风。";
+"Your installed Freefall's signature does not verify; reinstall from the releases page." = "你安装的 Freefall 签名校验未通过；请从发行页面重新安装。";
+"The downloaded app's code signature is broken, so it was not installed." = "下载的 App 代码签名已损坏，因此没有安装。";
+"The downloaded app is signed by a different developer (%@), so it was not installed." = "下载的 App 由另一位开发者签名（%@），因此没有安装。";
+"The signed manifest names another developer (%@), so the update was not installed." = "签名的更新清单指向另一位开发者（%@），因此没有安装这次更新。";
+"The downloaded disk image could not be opened (hdiutil %@)." = "下载的磁盘映像无法打开（hdiutil %@）。";
+"The disk image has no Freefall.app, so nothing was installed." = "磁盘映像里没有 Freefall.app，因此没有安装任何内容。";
+"The disk image's Freefall.app is a link or a file, not an app, so nothing was installed." = "磁盘映像里的 Freefall.app 是一个链接或文件，而不是 App，因此没有安装任何内容。";
+"Could not copy the new version next to Freefall: %@" = "无法把新版本拷贝到 Freefall 旁边：%@";
+"The downloaded app is not Freefall (%@), so it was not installed." = "下载的 App 不是 Freefall（%@），因此没有安装。";
+"The downloaded app is version %@, not %@, so it was not installed." = "下载的 App 版本是 %1$@，而不是 %2$@，因此没有安装。";
+"The update would go back to an older version, so it was not installed." = "这次更新会退回到更旧的版本，因此没有安装。";
+"Could not replace Freefall (%@). Nothing was changed." = "无法替换 Freefall（%@）。没有任何改动。";
+"The previous version is no longer on this Mac." = "之前的版本已经不在这台 Mac 上了。";
+"Could not go back (%@). Nothing was changed." = "无法回退（%@）。没有任何改动。";
+"none" = "无";
+
+/* 历史记录里的六个计时 */
+"clock See" = "观察";
+"clock Send" = "传输";
+"clock Think" = "推理";
+"clock Act" = "执行";
+"clock App" = "应用响应";
+"clock Check" = "核对";
+"ms" = "毫秒";
+
+/* 设置：大脑服务的连接状态 */
+"Connected" = "已连接";
+
+/* “关于”与弹窗菜单：拷贝诊断报告前的说明 */
+"Copies the app and macOS versions, mode, model name, which permissions are on, whether a key is saved, the last task's state, and error lines from the brain logs, for a GitHub issue. No keys, no request text and nothing seen on screen." = "会拷贝 App 和 macOS 的版本、模式、模型名称、哪些权限已打开、是否已保存密钥、上一个任务的状态，以及大脑服务日志里的错误行，方便提 GitHub issue。不包含密钥、请求文本，也不包含任何屏幕上看到的内容。";
+"%d s" = "%d 秒";

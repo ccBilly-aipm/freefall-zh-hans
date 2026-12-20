@@ -291,13 +291,13 @@ struct ChatGPTPlanRow: View {
                 Text("Use my ChatGPT plan")
             }
             .disabled(!state.useChatGPTPlan && !state.chatgptSignIn.usable)
-            .accessibilityHint(ChatGPTPlan.explainer)
-            Text(ChatGPTPlan.explainer).font(T.callout).foregroundStyle(P.ink2)
+            .accessibilityHint(L(ChatGPTPlan.explainer))
+            Text(L(ChatGPTPlan.explainer)).font(T.callout).foregroundStyle(P.ink2)
                 .fixedSize(horizontal: false, vertical: true)
             HStack(spacing: 6) {
                 Image(systemName: state.chatgptSignIn.usable ? "checkmark.circle.fill" : "info.circle")
                     .foregroundStyle(state.chatgptSignIn.usable ? P.landed : P.ink3).font(.system(size: 11))
-                Text(state.chatgptSignIn.summary).font(T.caption).foregroundStyle(P.ink3)
+                Text(L(state.chatgptSignIn.summary)).font(T.caption).foregroundStyle(P.ink3)
                 Button("Check again") { state.checkChatGPTPlan() }.buttonStyle(LinkButton())
             }
             ChatGPTSignInControls(state: state)
@@ -324,12 +324,12 @@ struct ChatGPTSignInControls: View {
                 if let page {
                     Button("No page opened? Open the sign-in page") { NSWorkspace.shared.open(page) }
                         .buttonStyle(LinkButton())
-                        .help(page.absoluteString)
+                        .help(L(page.absoluteString))
                 }
             }
         case .failed(let why):
             HStack(spacing: 8) {
-                Text(why).font(T.callout).foregroundStyle(P.cutaway).fixedSize(horizontal: false, vertical: true)
+                Text(L(why)).font(T.callout).foregroundStyle(P.cutaway).fixedSize(horizontal: false, vertical: true)
                 if state.chatgptSignIn != .missing {
                     Button("Try again") { state.signInToChatGPT() }.buttonStyle(LinkButton())
                 }

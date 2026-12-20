@@ -1,0 +1,21 @@
+/* 公司与服务名称：保持原文。并列项（“数据会发送给 OpenRouter、Google 和 OpenAI”）靠这些条目认出每一项 */
+"OpenRouter" = "OpenRouter";
+"OpenAI" = "OpenAI";
+"Anthropic" = "Anthropic";
+"Google" = "Google";
+"DeepSeek" = "DeepSeek";
+"Ollama" = "Ollama";
+"Gemini" = "Gemini";
+"Vercel" = "Vercel";
+"Groq" = "Groq";
+"TypeSafe" = "TypeSafe";
+"Meta" = "Meta";
+"Mistral" = "Mistral";
+"xAI" = "xAI";
+"Cohere" = "Cohere";
+
+/* 模型基准里的一项统计（与代码里的格式串完全一致） */
+"about $%.4f a task" = "每个任务约 $%.4f";
+
+/* 设置里的选项：本机语音模型 */
+"%@ (on this Mac)" = "%@（在这台 Mac 上）";

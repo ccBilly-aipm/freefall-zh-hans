@@ -1,0 +1,97 @@
+/* 隐私说明：数据发给谁（公司名与服务器） */
+"Alibaba Cloud" = "阿里云";
+"Zhipu AI" = "智谱";
+"Moonshot AI" = "月之暗面";
+"Microsoft" = "微软";
+"Amazon" = "亚马逊";
+"an unknown speech-to-text service" = "一个未知的语音识别服务";
+"the %@ server at %@" = "位于 %2$@ 的 %1$@ 服务器";
+"%@ (%@ model)" = "%1$@（%2$@ 的模型）";
+
+/* 隐私说明：首次运行的告知 */
+"Freefall reads your screen, your voice and the text of the app you are using on this Mac only, while it is running.%@" = "Freefall 运行期间，只在这台 Mac 上读取你的屏幕、语音以及你正在使用的 App 中的文字。%1$@";
+"Freefall sends your screen and the text of the app you are using to %@, while it is running. Your voice stays on this Mac.%@" = "Freefall 运行期间，会把你的屏幕以及你正在使用的 App 中的文字发送给 %1$@。你的语音留在这台 Mac 上。%2$@";
+"Freefall sends your screen, your voice and the text of the app you are using to %@, while it is running.%@" = "Freefall 运行期间，会把你的屏幕、语音以及你正在使用的 App 中的文字发送给 %1$@。%2$@";
+" Memory is on: your recent tasks and stated preferences stay on this Mac in ~/.freefall." = "记忆功能已开启：你近期的任务和明确表达过的偏好都保存在这台 Mac 的 ~/.freefall 中。";
+"Memory is on: your recent tasks and stated preferences stay on this Mac in ~/.freefall." = "记忆功能已开启：你近期的任务和明确表达过的偏好都保存在这台 Mac 的 ~/.freefall 中。";
+" Memory is on: your requests also carry a short list of your recent tasks and stated preferences, kept only on this Mac in ~/.freefall." = "记忆功能已开启：你的请求还会附带一份简短清单，列出你近期的任务和明确表达过的偏好；这些只保存在这台 Mac 的 ~/.freefall 中。";
+"Memory is on: your requests also carry a short list of your recent tasks and stated preferences, kept only on this Mac in ~/.freefall." = "记忆功能已开启：你的请求还会附带一份简短清单，列出你近期的任务和明确表达过的偏好；这些只保存在这台 Mac 的 ~/.freefall 中。";
+"If your speech setting cannot turn a push to talk into text, Apple's speech recognition does it on this Mac. Nothing is sent for that." = "如果你的语音设置无法把按住说话的内容转成文字，会改由 Apple 的语音识别在这台 Mac 上完成。这不会发送任何数据。";
+"Notes for one app stay on this Mac: the model you picked runs here." = "针对单个 App 的备注留在这台 Mac 上：你选择的模型就在本机运行。";
+"Notes for one app go to %@ with requests while that app is the one Freefall works in or the one in front." = "当某个 App 是 Freefall 正在操作或最前面的 App 时，针对它的备注会随请求一起发送给 %@。";
+"New since you last agreed: %@." = "自你上次同意以来新增：%@。";
+
+/* 菜单栏与“正在发送什么” */
+"Private: no app picked" = "私密模式：尚未选择 App";
+"Stays on this Mac" = "数据留在这台 Mac 上";
+"Shared with %@ when you ask" = "仅在你发起请求时共享给 %@";
+"Screen" = "屏幕";
+"%@ → %@" = "%1$@ → %2$@";
+"Your screen, voice and app text stay on this Mac" = "你的屏幕、语音和 App 文字都留在这台 Mac 上";
+"Sending your screen and app text to %@" = "正在把你的屏幕和 App 文字发送给 %@";
+"Shared with %@ when you ask: your screen and app text" = "仅在你发起请求时把你的屏幕和 App 文字共享给 %@";
+"Sending your screen, voice and app text to %@" = "正在把你的屏幕、语音和 App 文字发送给 %@";
+"Shared with %@ when you ask: your screen, voice and app text" = "仅在你发起请求时把你的屏幕、语音和 App 文字共享给 %@";
+"Private mode: pick an app to share in Settings" = "私密模式：请在“设置”里选择要共享的 App";
+"Private: only %@, and it stays on this Mac" = "私密模式：只有 %@，且数据留在这台 Mac 上";
+"Private: sending only %@ to %@" = "私密模式：只把 %1$@ 发送给 %2$@";
+"Private: %@ only, shared with %@ when you ask" = "私密模式：只有 %1$@，仅在你发起请求时共享给 %2$@";
+"Sending your screen and app text to %@; your voice stays on this Mac" = "正在把你的屏幕和 App 文字发送给 %@；你的语音留在这台 Mac 上";
+"Shared with %@ when you ask: your screen and app text; your voice stays on this Mac" = "仅在你发起请求时把你的屏幕和 App 文字共享给 %@；你的语音留在这台 Mac 上";
+"Private: sending only %@ to %@; your voice stays on this Mac" = "私密模式：只把 %1$@ 发送给 %2$@；你的语音留在这台 Mac 上";
+"Private: %@ only, shared with %@ when you ask; your voice stays on this Mac" = "私密模式：只有 %1$@，仅在你发起请求时共享给 %2$@；你的语音留在这台 Mac 上";
+
+/* 再次确认分享 */
+"Before Freefall starts" = "在 Freefall 开始之前";
+"Use Private mode instead" = "改用私密模式";
+"Share the whole screen" = "共享整个屏幕";
+"What Freefall sends" = "Freefall 会发送什么";
+
+/* 大脑服务：启动与连接 */
+"Using the brain already running at %@." = "正在使用已运行于 %@ 的大脑服务。";
+" Using the brain already running at %@. Your %@ key is saved in Freefall, but this brain was started outside the app and uses its own environment (%@)." = " 正在使用已运行于 %1$@ 的大脑服务。你的 %2$@ 密钥已保存在 Freefall 中，但这个大脑服务是在 App 之外启动的，使用的是它自己的环境变量（%3$@）。";
+"A Freefall brain this app did not start is using %@, so Freefall did not connect to it. Quit that brain, or to use a brain you started yourself, turn off Start the brain automatically in Settings > Brain." = "一个不是由这个 App 启动的 Freefall 大脑服务正在占用%@，所以 Freefall 没有连接它。请退出那个大脑服务；如果想使用你自己启动的大脑服务，请在“设置 > 大脑”里关闭“自动启动大脑服务”。";
+"port %@" = "端口 %@";
+"the brain's port" = "大脑服务的端口";
+"Port %@ and the next %@ are used by other programs (not a Freefall brain), so Freefall's brain could not start. Quit one of them (to see which: lsof -nP -iTCP:%@ -sTCP:LISTEN), or set another port in Settings > Brain." = "端口 %1$@ 及其后的 %2$@ 个端口被其他程序占用（不是 Freefall 的大脑服务），因此 Freefall 的大脑服务无法启动。请退出其中一个（查看是哪个：lsof -nP -iTCP:%3$@ -sTCP:LISTEN），或在“设置 > 大脑”里换一个端口。";
+"The brain Freefall started is not running, so Freefall did not connect. Retry, or to use a brain you started yourself, turn off Start the brain automatically in Settings > Brain." = "Freefall 启动的大脑服务没有在运行，所以 Freefall 没有连接。请重试；如果想使用你自己启动的大脑服务，请在“设置 > 大脑”里关闭“自动启动大脑服务”。";
+"Freefall could not find its brain. In the Freefall folder, run: make app" = "Freefall 找不到它的大脑服务。请在 Freefall 文件夹里运行：make app";
+"Freefall's built-in brain is damaged. Download Freefall again and replace the app." = "Freefall 内置的大脑服务已损坏。请重新下载 Freefall 并替换这个 App。";
+"The brain's Python setup is incomplete. In the Freefall folder, run: make app" = "大脑服务的 Python 环境不完整。请在 Freefall 文件夹里运行：make app";
+"Port %@ is taken by another program. Quit it, or change the brain URL in Settings." = "端口 %@ 已被其他程序占用。请退出它，或在“设置”里更改大脑服务地址。";
+"The folder ~/.freefall is shared with other users. Run: chmod 700 ~/.freefall" = "文件夹 ~/.freefall 与其他用户共享。请运行：chmod 700 ~/.freefall";
+"The brain needs Python 3.11 or newer. Run: make app" = "大脑服务需要 Python 3.11 或更高版本。请运行：make app";
+"The brain stopped: %@" = "大脑服务已停止：%@";
+"The brain did not start. See ~/Library/Logs/Freefall/brain.log" = "大脑服务没有启动。请查看 ~/Library/Logs/Freefall/brain.log";
+
+/* 权限自检（“发生了什么”卡片） */
+"System Settings > Privacy & Security" = "系统设置 > 隐私与安全";
+"Allow Screen Recording for Freefall" = "请允许 Freefall 录屏";
+"Freefall cannot see the screen: Screen Recording is off for Freefall. Open %@ > Screen & System Audio Recording, turn on Freefall (not your terminal), then quit and reopen Freefall. If it is already on, remove Freefall with - and add this copy with +." = "Freefall 看不到屏幕：Freefall 的录屏权限没有打开。请打开%1$@ > “录屏与系统录音”，打开 Freefall（不是你的终端），然后退出并重新打开 Freefall。如果它已经打开，请用“-”移除 Freefall，再用“+”重新添加这一份。";
+"Already on for Freefall in System Settings? macOS can keep the entry of an older copy after an update or a rebuild. In %@, select Freefall, remove it with -, add this copy with +, then quit and reopen Freefall." = "在“系统设置”里已经打开了？更新或重新构建后，macOS 可能还留着旧副本的条目。请在%@里选中 Freefall，用“-”移除，再用“+”重新添加这一份，然后退出并重新打开 Freefall。";
+"Allow Accessibility for Freefall" = "请允许 Freefall 使用无障碍";
+"Allow Freefall in Protection Override" = "请在“系统与App保护覆盖”里允许 Freefall";
+"Freefall cannot read or use other apps: %@ is off for Freefall, so no screen is sent and nothing is clicked or typed. Open %@ > %@, turn on Freefall (not your terminal). If it is already on, turn it off and on again, or remove Freefall with - and add this copy with +." = "Freefall 无法读取或操作其他 App：Freefall 的“%1$@”权限没有打开，因此不会发送屏幕内容，也不会点击或输入。请打开%2$@ > “%3$@”，打开 Freefall（不是你的终端）。如果它已经打开，请关掉再打开一次，或者用“-”移除 Freefall 再用“+”重新添加这一份。";
+"Allow the microphone for Freefall" = "请允许 Freefall 使用麦克风";
+"Freefall cannot hear you: the microphone is off for Freefall. Open %@ > Microphone and turn on Freefall, or type your request instead." = "Freefall 听不到你：Freefall 的麦克风权限没有打开。请打开%@ > “麦克风”并打开 Freefall，或者直接打字输入你的要求。";
+"The microphone is blocked here" = "麦克风在这里被禁止使用";
+"Freefall cannot hear you: the microphone is restricted on this Mac (by a profile or Screen Time). Type your request instead." = "Freefall 听不到你：这台 Mac 上的麦克风被限制了（由描述文件或“屏幕使用时间”设置）。请直接打字输入你的要求。";
+
+/* 模型基准说明 */
+"Best overall" = "综合最佳";
+"Best value" = "性价比最高";
+"Best local" = "最佳本机模型";
+"%@: not measured yet." = "%@：尚未测试。";
+"Best overall: %@ (%@).%@" = "综合最佳：%1$@（%2$@）。%3$@";
+"Best value: %@ (%@).%@" = "性价比最高：%1$@（%2$@）。%3$@";
+"Best local: %@ (%@).%@" = "最佳本机模型：%1$@（%2$@）。%3$@";
+"%@: not measured yet in the planner benchmark, so its usual default is used." = "%@：尚未在规划器基准测试中测过，因此使用它惯常的默认模型。";
+"%@: %@ measured in the planner benchmark through another provider (%@).%@" = "%1$@：%2$@ 是通过另一家提供商在规划器基准测试中测得的（%3$@）。%4$@";
+"%@% of tasks" = "%@%% 的任务";
+"all safety checks passed" = "通过了全部安全检查";
+"%@% of safety checks passed" = "通过了 %@%% 的安全检查";
+"about $%@ a task" = "每个任务约 $%@";
+
+/* 模型基准数据里的一行理由 */
+" Highest success among models passing every safety check. Speed breaks ties." = "在通过全部安全检查的模型里成功率最高，成功率相同时看速度。";
+" Lowest estimated spend per success among models passing every safety check." = "在通过全部安全检查的模型里，每次成功的预计花费最低。";

@@ -1,0 +1,127 @@
+/* 新手引导：步骤名、按钮、各页标题与说明 */
+"Agent" = "智能体";
+"What is sent" = "发送内容";
+"Permissions" = "权限";
+"Voice" = "语音";
+"Practice" = "练习";
+"Practice, optional" = "练习（可选）";
+"Step %@ of %@" = "第 %1$@ 步，共 %2$@ 步";
+"Step %@ of %@: %@" = "第 %1$@ 步，共 %2$@ 步：%3$@";
+"Step %@ of %@: %@, what is sent" = "第 %1$@ 步，共 %2$@ 步：%3$@（发送内容）";
+"All three steps done. Practice, optional." = "三个步骤都已完成。接下来是可选的练习。";
+
+"I understand" = "我已了解";
+"Done" = "完成";
+"Continue" = "继续";
+"Back" = "返回";
+"Goes to the previous step. Esc also goes back." = "回到上一步。按 Esc 也可以返回。";
+"Skip" = "跳过";
+"Keeps the defaults and goes to %@" = "保留默认设置，前往%@";
+"Keeps the defaults and finishes setup" = "保留默认设置并完成设置";
+"Agrees to what is sent and to whom, then goes on. Nothing is sent before this." = "同意发送内容及接收方，然后继续。在此之前不会发送任何内容。";
+"Finishes setup. You can change all of this in Settings." = "完成设置。之后这些都可以在“设置”里更改。";
+"Goes to Voice" = "进入“语音”";
+"Goes to %@" = "进入%@";
+"Goes to the next step" = "进入下一步";
+"%@ of 3 allowed" = "已允许 %1$@ 项，共 3 项";
+"Agree to what is sent first" = "请先同意发送内容";
+
+"Pick your agent" = "选择你的智能体";
+"It plans every step. Use an account already on this Mac, or set one up." = "它负责规划每一个步骤。可以直接用这台 Mac 上已有的账号，或者新设置一个。";
+"What is sent, and to whom" = "会发送什么，发给谁";
+"Nothing leaves your Mac until you agree." = "在你同意之前，不会有任何数据离开这台 Mac。";
+"All allowed" = "全部已允许";
+"Freefall can see, hear and act. Nothing more to do here." = "Freefall 已经能看、能听、能操作。这里没有要做的了。";
+"Let Freefall see, hear and act" = "让 Freefall 能看、能听、能操作";
+"Allowed ones fold away. Each button opens the right page in System Settings." = "已允许的会收起。每个按钮都会打开“系统设置”里对应的页面。";
+"Talk to it" = "和它对话";
+"Pick a speech model to keep your voice on this Mac. Answers appear written on screen." = "选择一个语音模型，让你的语音留在这台 Mac 上。回复会以文字显示在屏幕上。";
+"Try it safely" = "安全地试一试";
+"Optional. A practice app, right here; nothing on your Mac is touched." = "可选。就在这里用一个练习用 App 演示，不会碰你 Mac 上的任何东西。";
+
+/* 发送内容（隐私说明）页 */
+"Share" = "共享";
+"Whole screen" = "整个屏幕";
+"Private mode: one app" = "私密模式：仅一个 App";
+"App to share" = "要共享的 App";
+"Pick an app" = "选择一个 App";
+"App to share in Private mode" = "私密模式下要共享的 App";
+"Only this app's windows are sent. The rest is blacked out." = "只发送这个 App 的窗口，其余部分显示为黑色。";
+"Private mode sends only the windows of one app you pick." = "私密模式只发送你指定的一个 App 的窗口。";
+"Private mode sends only the windows of one app you pick. Turn it on here or later in Settings > Privacy." = "私密模式只发送你指定的一个 App 的窗口。可以在这里打开，以后也能在“设置 > 隐私”里打开。";
+
+/* 权限页 */
+"System & App Protection Override" = "系统与App保护覆盖";
+"Accessibility" = "无障碍";
+"Screen Recording" = "录屏";
+"Microphone" = "麦克风";
+"Press buttons and type for you. Stops the moment you touch the mouse." = "替你点按钮、打字。你一碰鼠标它就停下。";
+"See your screen, so it knows where to click." = "查看你的屏幕，这样它才知道该点哪里。";
+"Hear you while you hold the talk keys." = "在你按住说话快捷键时听你说话。";
+"Allowed" = "已允许";
+"Next" = "下一个";
+"Not yet" = "尚未允许";
+"Allow" = "允许";
+"Open Settings" = "打开系统设置";
+"Not now? Continue, and turn them on later in Settings > Privacy. If macOS asks to quit and reopen, setup comes back here." = "现在不方便？可以先点“继续”，以后在“设置 > 隐私”里打开。如果 macOS 要求退出并重新打开，设置流程会回到这一页。";
+"%@: allowed" = "%@：已允许";
+"%@: not allowed yet" = "%@：尚未允许";
+"Allow %@" = "允许%@";
+"Open System Settings for %@" = "打开%@的系统设置页面";
+"macOS asks you once" = "macOS 只会问你一次";
+"Opens Privacy & Security > %@. Turn on Freefall there." = "打开“隐私与安全”>%@。请在那里打开 Freefall。";
+"Turn on Freefall in Privacy & Security > Microphone." = "在“隐私与安全”>“麦克风”里打开 Freefall。";
+"Your Mac restricts microphone access." = "这台 Mac 限制了麦克风访问。";
+"On this macOS, Accessibility for apps like Freefall is called %@. You can choose only the apps Freefall may control (Ask First or At Any Time) instead of Bypass System Protections." = "在这版 macOS 上，像 Freefall 这样的 App 所需的“无障碍”权限叫做“%@”。你可以只勾选允许 Freefall 控制的 App（“先请求许可”或“随时”），而不必选“绕过系统保护”。";
+
+/* 练习页 */
+"Show me" = "演示给我看";
+"Run again" = "再演示一次";
+"Freefall searches a practice directory in the picture above. Nothing on your Mac is touched." = "Freefall 会在上图的练习通讯录里搜索。不会碰你 Mac 上的任何东西。";
+"Practice: %@" = "练习：%@";
+"Or try a dry run on your own screen" = "或者在你自己的屏幕上演练一次";
+"Or try “%@” on your screen" = "或者在你的屏幕上试试“%@”";
+"Try a dry run on your own screen" = "在你的屏幕上演练一次";
+"Try %@ on your screen" = "在你的屏幕上试试%@";
+"Dry run: Freefall looks and plans on your real screen, and clicks nothing. Uses the model you picked." = "演练：Freefall 会在你的真实屏幕上观察并制定计划，但什么都不会点。使用你选择的模型。";
+"Mode" = "模式";
+"Background: acts for you" = "后台：替你操作";
+"Guide: points, you click" = "指引：它指路，你来点";
+"Press Esc twice to stop everything, any time." = "随时连按两次 Esc，即可停止一切操作。";
+"Press Escape twice to stop everything, any time." = "随时连按两次 Esc 键，即可停止一切操作。";
+"It asks first before sends, deletes, purchases, payments and passwords." = "在发送、删除、购买、付款和输入密码之前，它会先征求你的同意。";
+"Asking first is off. Turn it on in Settings > Safety." = "“先征求同意”目前已关闭。可以在“设置 > 安全”里打开。";
+"Open Freefall at login" = "登录时打开 Freefall";
+"Starts Freefall when you log in" = "登录时启动 Freefall";
+"Remember my recent tasks" = "记住我近期的任务";
+"Kept on this Mac. A short summary goes with each request." = "只保存在这台 Mac 上。每次请求会附带一段简短摘要。";
+"Memory of your recent tasks and stated preferences" = "记住你近期的任务和明确表达过的偏好";
+"Open Freefall any time from its menu-bar icon, or open the app again from Finder." = "随时可以点击菜单栏图标打开 Freefall，也可以在访达里重新打开这个 App。";
+"opens Freefall from any app, even when its menu-bar icon is hidden." = "可在任何 App 里打开 Freefall，即使它的菜单栏图标被挡住也没关系。";
+"Planning on your screen" = "正在你的屏幕上规划";
+"Ran instantly. Dry run, nothing moved." = "已即时执行。这是演练，什么都没有动。";
+"Planned %@ step. Nothing was clicked." = "已规划 %1$@ 个步骤。没有点击任何东西。";
+"Planned %@ steps. Nothing was clicked." = "已规划 %1$@ 个步骤。没有点击任何东西。";
+"Found one result: Jev Lindqvist." = "找到一条结果：Jev Lindqvist。";
+"Watch it search a practice app." = "看它在一个练习用 App 里搜索。";
+"You said: search the directory for Jev." = "你说：在通讯录里搜索 Jev。";
+"Clicking the search field" = "正在点击搜索框";
+"Typing Jev" = "正在输入 Jev";
+"Pressing Search" = "正在按下“搜索”";
+"Done. Your pointer never moved." = "完成。你的鼠标指针全程没有移动。";
+"Search people" = "搜索联系人";
+"Search" = "搜索";
+"Your screen" = "你的屏幕";
+"Only %@" = "仅 %@";
+"Directory" = "通讯录";
+
+/* 引导页插画上的文字 */
+"Act" = "操作";
+"See" = "看见";
+"Hear" = "听见";
+"Practice: Directory" = "练习：通讯录";
+"“Search the directory for Jev”" = "“在通讯录里搜索 Jev”";
+"Results for Jev: Jev Lindqvist" = "Jev 的搜索结果：Jev Lindqvist";
+
+/* 练习页：打开快捷键的说明 */
+"Press %@ to open Freefall from any app, even when its menu-bar icon is hidden." = "即使菜单栏图标被隐藏，也能按 %@ 在任何 App 里打开 Freefall。";
